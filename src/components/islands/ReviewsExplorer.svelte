@@ -644,7 +644,7 @@
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
     try {
       // Tier needs the wrapper (all tier rows); wide/cover capture the inner
-      // grid to skip the side gutters and the grid's collapsed-out mt-20,
+      // grid to skip the side gutters and the grid's collapsed-out top margin,
       // which would otherwise misalign the clone.
       const root = document.querySelector<HTMLElement>(
         layout === 'tier' ? '#all-card-wrapper' : '[data-capture-root]'
@@ -1422,7 +1422,7 @@
           : 'grid-cols-cover-cards-mobile sm:grid-cols-cover-cards'}
       <div
         data-capture-root
-        class="container mx-auto justify-center grid mt-20 gap-4 sm:gap-12 {cols}"
+        class="container mx-auto justify-center grid mt-20 sm:mt-8 gap-4 sm:gap-12 {cols}"
       >
         {@render cards(group.posts)}
       </div>
