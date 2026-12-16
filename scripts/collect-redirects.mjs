@@ -20,7 +20,7 @@ import path from 'node:path';
 import { glob } from 'glob';
 import matter from 'gray-matter';
 
-const CONTENT_GLOB = 'content/{reviews,blogs}/*/index.{md,mdx}';
+const CONTENT_GLOB = 'content/{reviews,blogs}/**/index.{md,mdx}';
 
 function normalise(alias) {
   if (!alias) return null;
@@ -40,7 +40,9 @@ export async function collectRedirects(repoRoot = process.cwd()) {
   const canonicalUrls = new Set();
   for (const file of files) {
     const rel = path.relative(repoRoot, file);
-    const [, collection, slug] = rel.split(path.sep);
+    const parts = rel.split(path.sep);
+    const collection = parts[1];
+    const slug = parts.slice(2, -1).join('/');
     canonicalUrls.add(normalise(`/${collection}/${slug}`));
   }
 
@@ -66,7 +68,7 @@ export async function collectRedirects(repoRoot = process.cwd()) {
     const rel = path.relative(repoRoot, file);
     const parts = rel.split(path.sep);
     const collection = parts[1];
-    const slug = parts[2];
+    const slug = parts.slice(2, -1).join('/');
     const target = normalise(`/${collection}/${slug}`);
 
     for (const alias of rawAliases) {
