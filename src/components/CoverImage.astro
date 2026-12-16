@@ -68,7 +68,15 @@ function findCover(): ImageMetadata | undefined {
     );
     if (match) return match[1].default;
   }
-  const colocated = Object.entries(colocatedCovers).find(([path]) =>
+  const directColocated = Object.entries(colocatedCovers).find(([path]) => {
+    const normalizedPath = path.toLowerCase();
+    const entryDirectory = `/${entry.id.toLowerCase()}/`;
+    const entryDirectoryIndex = normalizedPath.lastIndexOf(entryDirectory);
+    if (entryDirectoryIndex === -1) return false;
+    const filename = normalizedPath.slice(entryDirectoryIndex + entryDirectory.length);
+    return filename.startsWith('cover.') && !filename.includes('/');
+  });
+  const colocated = directColocated ?? Object.entries(colocatedCovers).find(([path]) =>
     path.includes(`/${entry.id}/`)
   );
   if (colocated) return colocated[1].default;
