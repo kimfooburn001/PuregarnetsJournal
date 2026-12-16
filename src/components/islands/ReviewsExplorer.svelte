@@ -1422,7 +1422,7 @@
           : 'grid-cols-cover-cards-mobile sm:grid-cols-cover-cards'}
       <div
         data-capture-root
-        class="container mx-auto justify-center grid mt-20 sm:mt-8 gap-4 sm:gap-12 {cols}"
+        class="container mx-auto justify-center grid mt-8 gap-4 sm:gap-12 {cols}"
       >
         {@render cards(group.posts)}
       </div>
