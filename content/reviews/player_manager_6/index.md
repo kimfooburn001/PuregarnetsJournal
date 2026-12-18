@@ -253,12 +253,10 @@ Raffi. Raffi, mate, what have you done?
 
 Robert, oh Robert 😄 I am loving the change in the match—Max is having fun now.
 
-———
+### Ending Thoughts
 
 The stats of Chester all in one place were such a treat! I really wanted that but was too lazy to find where the player stats are in what book lol. 
 
 It was rather sad to read about the Women’s team. A bunch of the girls have already maxed their PA and are all in their late teens. Pretty young, yet with no chance of ever improving anymore while the team still goes up without them. It’s also kinda wild to read about a bunch of 10-year-olds with higher PAs than the Men’s Team 😂
-
-———
 
 And I am done! That was a more rollercoaster ride than book 5, phew. And the devastation at the end with a reminder that the future is still bright with the youth systems 😆 I am already on to the RR for the rest muahaha
