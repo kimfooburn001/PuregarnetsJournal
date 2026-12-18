@@ -80,11 +80,12 @@ const reviews = defineCollection({
       read_through: z.string().optional(),
       search_terms: z.string().default(''),
       aliases: z.array(z.string()).default([]),
-      // The frontmatter uses Hugo's `links: { amazon: "...", audible: "..." }`
-      // pattern. Zod v3 (Astro 5) takes the value schema only — passing a key
-      // schema as the second arg becomes a no-op in older versions, so just
-      // declare values are strings and let any well-formed key through.
-      links: z.record(z.string()).default({}),
+      // Link values may be null or blank in frontmatter to inherit from the
+      // series entry. Zod v3 takes the value schema as the sole argument.
+      links: z.preprocess(
+        (value) => value == null ? {} : value,
+        z.record(z.string().nullable()).default({}),
+      ),
       video: z.string().optional(),
       images: z.array(z.string()).optional(),
       short_title: z.string().optional(),
