@@ -198,6 +198,6 @@ Aww, Pascal’s really leaving? He’s being such an idiot. 🙄
 
 Wait, it’s the Epilogue already? This book is short. And yay! It was a scam! Pascal is staying 🙌
 
-———
+### Ending Thoughts
 
-Final thoughts: decent book, some good moments. But mostly it was uphill fighting and lots of man-management for Max. An interesting change of pace with some nice scenes of characters overcoming emotional or non-tangible obstacles. I miss a bunch of the older players though 🥹 And we still have nothing on the youth teams since 🥲 Oh, ya, we still have no mention of the new employees, like the new physios I think, that were mentioned in the Maxterplan chapter. Were they part-time? Can’t remember 🤔 Ok, on to the next!
+Decent book, some good moments. But mostly it was uphill fighting and lots of man-management for Max. An interesting change of pace with some nice scenes of characters overcoming emotional or non-tangible obstacles. I miss a bunch of the older players though 🥹 And we still have nothing on the youth teams since 🥲 Oh, ya, we still have no mention of the new employees, like the new physios I think, that were mentioned in the Maxterplan chapter. Were they part-time? Can’t remember 🤔 Ok, on to the next!
