@@ -10,20 +10,37 @@ export function resolveSeriesReviewData(
   entry: ReviewEntry,
   allEntries: ReviewEntry[],
 ) {
-  const firstBook =
+  const seriesSource =
     entry.data.series_order != null && entry.data.series_order > 1
       ? allEntries.find(
           (candidate) =>
+            candidate.id !== entry.id &&
+            candidate.data.series_name === entry.data.series_name &&
+            candidate.data.tags.includes('series'),
+        ) ??
+        allEntries.find(
+          (candidate) =>
+            candidate.id !== entry.id &&
             candidate.data.series_name === entry.data.series_name &&
             candidate.data.series_order === 1,
-       )
+        )
       : undefined;
 
   const inherited = entry.data._seriesInheritedFields;
-  const first = firstBook?.data;
+  const first = seriesSource?.data;
+  const nonEmptyLinks = (links: Record<string, string | null>) =>
+    Object.fromEntries(
+      Object.entries(links).filter(
+        ([, link]) => typeof link === 'string' && link.trim() !== '',
+      ),
+    );
 
   return {
     ...entry.data,
+    links: {
+      ...nonEmptyLinks(first?.links ?? {}),
+      ...nonEmptyLinks(entry.data.links),
+    },
     description:
       inherited.description && first ? first.description : entry.data.description,
     review: inherited.review && first ? first.review : entry.data.review,
