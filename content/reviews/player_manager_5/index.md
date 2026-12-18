@@ -15,9 +15,9 @@ name: "Player Manager 5"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0DNKMF89V
     audible: https://www.audible.com/pd/Player-Manager-5-A-Sports-Progression-Fantasy-Audiobook/B0DQ6C7VK7
-    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
-    personal: https://soccersupremo.com/  
-aliases: [/book-reviews/player_manager_5]
+    royal_road: 
+    personal: 
+aliases: [/book-reviews/player_manager/5]
 tags: 
 search_terms: 
 read_through: 
