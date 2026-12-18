@@ -112,6 +112,6 @@ Uhhh, okay Max. I don’t know about your coaching idea 😅 It sounds pretty co
 
 Oh wow, that was wild, that was so cool! It would be so fun to see that type of tactic live in a movie or something. 🙌
 
-———
+### Ending Thoughts
 
 And I am done, wow what an ending. And after that we only get interviews and podcasts to get the story gah. I want to know who was it and what Max is feeeeeling. I am so excited for what comes next because everyone says it’s gonna be S tier level after book 4 ayyyy 🙌
