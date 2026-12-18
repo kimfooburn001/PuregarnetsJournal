@@ -178,7 +178,7 @@ I am about 76% of the way through, and I am disliking the multiple “last bit o
 
 I think the main cause is the World Cup mini-games/quizzes. Since he has to watch or participate in each one, he can’t go off and manage some random Sunday League team with actual human beings instead of NPCs on a mental screen. And here I am procrastinating instead of powering through lol.
 
-### 4/9/2026 - Final Thoughts
+### 4/9/2026 - Ending Thoughts
 
 And I am finally done with Book 2! 🙌🙌🙌 I made it 🙂‍↕️ There was a very dangerous section in the second half where I was hating how rude, manic, and arrogant Max was being to seemingly anyone—even strangers. There were almost no interruptions of Max being his better, more endearing self in between to break up his dickish streak. Add in the weird Nick section and the stupid World Cup mini-games reducing all actual managing or watching people play football in person, and it was turning into a slog.
 
