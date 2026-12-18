@@ -149,9 +149,12 @@
       })
       .sort((a, b) => {
         const dateField = sortBy === 'read' ? 'readDate' : 'date';
-        return sortOrder === 'recent'
-          ? b[dateField].localeCompare(a[dateField])
-          : a[dateField].localeCompare(b[dateField]);
+        const dateOrder =
+          sortOrder === 'recent'
+            ? b[dateField].localeCompare(a[dateField])
+            : a[dateField].localeCompare(b[dateField]);
+
+        return dateOrder || a.name.localeCompare(b.name);
       });
   });
 
