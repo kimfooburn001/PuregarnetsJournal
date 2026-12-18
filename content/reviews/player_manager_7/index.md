@@ -185,7 +185,7 @@ Ah, I can’t stop smiling 🥹
 
 These titles, man 😆
 
-———
+### Ending Thoughts
 
 Soo, end-of-book thoughts. I’m a bit sad and disappointed that it wasn’t focused on the youths, haha. Ah well. Hopefully, the next book will be. I'm miiildly suspicious of TJ, but eh. I'm sad the lower PA guys are leaving. I'm somewhat excited about getting more intensive managing matches. I'm excited to get new characters to focus on in the men’s team. I'm looking forward to more base-building of Chester. I'm still wishing for Max to do more managing of the youths and the pan teams like before.
 
@@ -194,4 +194,3 @@ Well, it was a fun book. The Grimsby part brought it down a little. I think if M
 On other things, I wonder if there is more growth to be had within Chester? Specifically, character and relationship growth 🤔 Because it seems pretty solid now. I miss those heart-to-hearts with Youngster, Henri, and Jackie. We didn’t get much of that recently, I feel. Possibly Pascal was one, but I didn’t really get much from that.
 
 I think I’ll rate it 4.3 stars.
-
