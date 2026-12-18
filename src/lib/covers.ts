@@ -57,8 +57,12 @@ type Resolvable = CollectionEntry<'reviews' | 'blogs' | 'tutorials'>;
 
 function findColocatedExplicit(entry: Resolvable, wantedFile: string): ImageMetadata | undefined {
   const wanted = wantedFile.toLowerCase();
+  const bundlePrefix = `/content/reviews/${entry.id}/`;
   for (const [path, mod] of Object.entries(COLOCATED)) {
-    if (path.includes(`/${entry.id}/`) && path.toLowerCase().endsWith(wanted)) {
+    const relativePath = path.startsWith(bundlePrefix)
+      ? path.slice(bundlePrefix.length)
+      : '';
+    if (!relativePath.includes('/') && path.toLowerCase().endsWith(wanted)) {
       return mod.default;
     }
   }
@@ -66,8 +70,12 @@ function findColocatedExplicit(entry: Resolvable, wantedFile: string): ImageMeta
 }
 
 function findColocated(entry: Resolvable): ImageMetadata | undefined {
+  const bundlePrefix = `/content/reviews/${entry.id}/`;
   for (const [path, mod] of Object.entries(COLOCATED)) {
-    if (path.includes(`/${entry.id}/`)) return mod.default;
+    const relativePath = path.startsWith(bundlePrefix)
+      ? path.slice(bundlePrefix.length)
+      : '';
+    if (relativePath && !relativePath.includes('/')) return mod.default;
   }
   return undefined;
 }
