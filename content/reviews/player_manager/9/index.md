@@ -134,6 +134,53 @@ Sorry, Ray, impressive guesses, but Max was constrained by the curse and not bec
 
 Hmm, the way he talked at the end of the podcast, Ray felt like a preachy Max to me, though 🙂‍↕️
 
+(Edit: Okay, I understand now that Max really is an unreliable narrator. He disses fans, wants to buy clubs and all that, and says it’s for himself, a last chance, a backup plan, etc. etc., but honestly, it’s for Chester haha 😂 All these things he does really are to build up Chester, no matter what words he thinks on the page or says to others. Because he gets so emotional about it, and he wouldn’t if he didn’t care. It makes sense after watching that video they put up at the Fan Forum.)
+
+———
+
+So this Welsh FA people thing, I do hope Max won’t burn any bridges 😫 Would be nice if he went cold instead of hot 😅 Be cold and ruthless instead of a hothead and screamy.
+
+### C8
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">You've lost Sumo, you've lost Barnesy,…</button>
+
+Hmmm, was Max’s plan really just to blast socials every day with each new contract to generate hype that he is the reason those players came to Chester? Seems…tame 🤔 And while I was all “as expected” when even Sumo got fed up and posted on socmed after Max replayed the interview…when I read the above sentence, I kinda feel sus 🧐 Because they are Max’s supporters… I don’t think Sumo is that die-hard an extreme fan to bother with the FA or anything. He’s a streamer introvert. And Barnesy is an army guy and close with the Brig. Feels like it would take a whole lot more for him to turn on Max 🧐
+
+Ah, it was indeed a scam haha. Looks like the plan is still live. Guess I need to wait until Jan to find out.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"You were going crazy on the touchline. It's not like you. We were wondering when we'd see it again, and Spectrum said he could turn it on whenever he wanted.”</button>
+
+Damn Spectrum 😂 Honestly, this guy feels like he’s aged backwards into a fun, cheerful, and nerdy youth manager person from the shifty and dull Spectrum Max knew. He even dares to play with fire (Max) now 😂 Anyway, I love this McD scene—some chill bonding time over food.
+
+### C9
+
+Oh! I thought it was Beth, but her name popped up because she helped with Mr Yalley. Interesting.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"I want them to come at me. It's a trap, Kisi…"</button>
+
+Ooh, like the takeover? Huh. I am liking this Max. He feels calmer, but still intense.
+
+———
+
+I loved this chapter. It was full of Kisi’s personality and the Yalleys, who always put out a wholesome vibe. I loved the day out and all the secrets we found out. And it’s sweet that we get to see how other people also notice that Max doesn’t trust easily, and that he does trust Mr. Yalley 100%. It’s just fuzzy feelings. I adore this type of chapter and hope we get a lot more of these peppered throughout the story to add some nice bits in between the stressful bits, boring bits, foreboding bits, etc. Max’s life is filled with lovely people, and he does have outings with them—we just don’t get much screen time of it.
+
+### C10
+
+Oh! I am delighted 😆 Such a nice word to use, and I'm happy to find a place to use it 😂 The players have a group chat to complain about Max’s inexplicable decisions hahaha 😆 Idk why, but it just feels delightful to know this chat exists 😆
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"What's European Christmas dinner?" says Omari. It's like hearing a ghost. He is out on loan. He should be in Wales.</button>
+
+Hahaha Pascal lol, the imagery 😂
+
+———
+
+"And the kid says okay let's go to my house and I'll ask my mum if I can sign for your club. But the little fucker was scamming me! He told his mum I was having a meltdown in the park and I needed some tea and warm clothes and I was like pish posh I'm fine I'll take a tea I'm gasping but let's talk about the advantages of being a right-footed left back. And she listens to me and says she doesn't have any clothes my size but is there anyone she can call for me? I take my phone out to show her there's no need but it's been sort of zapped by getting soaked. So she says oh you poor dear and tries to give me twenty pounds! I say I'm not homeless, I'm Cliff Daps, a scout for West Didsbury I was only out walking the dog when I saw your boy and she says looks like your dog was walking you!"
+
+
 ### Ending Thoughts
 
 I reeeeally liked this book. There was a far higher ratio of good experiences (lots of outsider POV, bonding moments, Max being charismatic, kids, good feels, new and novel situations) to bad ones (boring stuff, dread of Max doing offensive shit, Max doing the offensive shit and then the bad consequences, stale game matches). Pretty happy with it, think I’ll rate it 4.5/5 ☺️. Best part is that it made me super excited to read the next book hehe.
