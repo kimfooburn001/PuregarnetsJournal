@@ -5,7 +5,7 @@ title: "A Review of Ted Steel's 'Player Manager Book 5'"
 short_title: "PM 5"
 description: 
 read_on: 2026-09-12
-date: 2026-12-06
+date: 2026-12-18
 auth: Ted Steel
 categories: [book-reviews]
 review: A
