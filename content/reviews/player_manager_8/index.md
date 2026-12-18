@@ -13,9 +13,9 @@ weight: 100037
 serieswordcount: 
 name: "Player Manager 8"
 links:
-    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
-    personal: https://soccersupremo.com/  
-aliases: [/book-reviews/player_manager_8]
+    royal_road: 
+    personal: 
+aliases: [/book-reviews/player_manager/8]
 tags: 
 search_terms: 
 read_through: 
