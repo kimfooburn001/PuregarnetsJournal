@@ -28,19 +28,22 @@ export function resolveSeriesReviewData(
 
   const inherited = entry.data._seriesInheritedFields;
   const first = seriesSource?.data;
-  const nonEmptyLinks = (links: Record<string, string | null>) =>
-    Object.fromEntries(
-      Object.entries(links).filter(
-        ([, link]) => typeof link === 'string' && link.trim() !== '',
-      ),
-    );
+  const links = Object.fromEntries(
+    Object.entries(entry.data.links).flatMap(([key, link]) => {
+      const resolvedLink =
+        typeof link === 'string' && link.trim() !== ''
+          ? link
+          : first?.links[key];
+
+      return typeof resolvedLink === 'string' && resolvedLink.trim() !== ''
+        ? [[key, resolvedLink]]
+        : [];
+    }),
+  );
 
   return {
     ...entry.data,
-    links: {
-      ...nonEmptyLinks(first?.links ?? {}),
-      ...nonEmptyLinks(entry.data.links),
-    },
+    links,
     description:
       inherited.description && first ? first.description : entry.data.description,
     review: inherited.review && first ? first.review : entry.data.review,
