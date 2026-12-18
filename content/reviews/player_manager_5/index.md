@@ -122,6 +122,6 @@ But this? Wow. I was spellbound. I didn’t know a football match could be so si
 
 Also, holy cow, Brigs—what suaveness you have! That was hella smooth, dayum. Max, he should be the one doing the interviews from now on, no question.
 
-———
+### Ending Thoughts
 
 And I am done! I liked the ending, no cliffhanger, no real dread for something to happen, no crash from the high of the book’s climax. Quite nice. Of course, Max did something big and then it ended. Strangely, it doesn’t feel all that crazy 😂 I am just curious about how it's going to fit into his goals.
