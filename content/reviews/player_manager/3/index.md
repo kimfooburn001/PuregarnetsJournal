@@ -16,7 +16,7 @@ links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CQKNFR65/
     audible: https://www.audible.com/pd/Player-Manager-3-A-Sports-Progression-Fantasy-Audiobook/B0CQMR4RJF
     royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
-    personal: https://soccersupremo.com/    
+    personal: 
 aliases: [/book-reviews/player_manager/3]
 tags: 
 search_terms: 
