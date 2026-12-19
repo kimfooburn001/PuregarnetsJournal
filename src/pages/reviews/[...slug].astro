@@ -352,6 +352,9 @@ const reviewMarkdown =
           for (const attribute of button.attributes) {
             spoiler.setAttribute(attribute.name, attribute.value);
           }
+          while (button.firstChild) {
+            spoiler.append(button.firstChild);
+          }
           spoiler.setAttribute('role', 'button');
           spoiler.setAttribute('tabindex', '0');
           spoiler.addEventListener('keydown', (event) => {
