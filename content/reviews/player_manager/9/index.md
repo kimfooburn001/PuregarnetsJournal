@@ -178,8 +178,33 @@ Hahaha Pascal lol, the imagery 😂
 
 ———
 
-"And the kid says okay let's go to my house and I'll ask my mum if I can sign for your club. But the little fucker was scamming me! He told his mum I was having a meltdown in the park and I needed some tea and warm clothes and I was like pish posh I'm fine I'll take a tea I'm gasping but let's talk about the advantages of being a right-footed left back. And she listens to me and says she doesn't have any clothes my size but is there anyone she can call for me? I take my phone out to show her there's no need but it's been sort of zapped by getting soaked. So she says oh you poor dear and tries to give me twenty pounds! I say I'm not homeless, I'm Cliff Daps, a scout for West Didsbury I was only out walking the dog when I saw your boy and she says looks like your dog was walking you!"
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"And the kid says okay let's go to my house and I'll ask my mum if I can sign for your club. But the little fucker was scamming me! He told his mum I was having a meltdown in the park and I needed some tea and warm clothes and I was like pish posh I'm fine I'll take a tea I'm gasping but let's talk about the advantages of being a right-footed left back. And she listens to me and says she doesn't have any clothes my size but is there anyone she can call for me? I take my phone out to show her there's no need but it's been sort of zapped by getting soaked. So she says oh you poor dear and tries to give me twenty pounds! I say I'm not homeless, I'm Cliff Daps, a scout for West Didsbury I was only out walking the dog when I saw your boy and she says looks like your dog was walking you!"</button>
 
+Guys, this whole rant is amazing in multiple angles: that Max was crying (aww), the poor accosted kid was worried and responsible about this random dude, the scam, the mother’s reaction, the dog walking Max, that Max even wrote all this down and the fact that Sandra is narrating what he wrote to a bunch of football men hahaha 😂😂😂
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"You've got four players in a vertical line," Sandra says, which is pretty much the most hurtful thing I've ever experienced.</button>
+
+😂😂😂
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Two one four two one," I say. It's better but it's insane and it's still ugly as sin.</button>
+
+Idk why, but Pascal calling formations ugly in such a disbelieving tone, the strength of emotion is hilarious 😂
+
+———
+
+Hmmm, not sure I understood that situation of Pascal and the goalie. Good bad? Or what happened exactly. He said he got a chance to take out the goalie, I thought it was to smack against the goalie and injure him while taking a card for himself. Since the goalie is too good. But then he dove over the goalie’s arm so I thought he was following Max’s teachings to beat them without fouls.
+
+But then Pascal said the goalie was a step further and did something. So that implies that my assumption that Pascal was planning to do something against Max’s teaching but decided not to in the end and lost the win? The part where Pascal simulated being hurt and got a yellow card. So yeah, I don’t know the planned situation, the actual situation and what failed or not and was it a good thing or bad or what. 🧐
+
+Anyway, I very much liked this chapter. It’s a breath of much-wanted fresh air to see a game being explained from someone other than Max, who might be a bit too high-overview or the podcasters, which get too factual and brief. It’s nice to get into the nitty-gritty of someone purely on the field with no other future planning all the time.
+
+### C12
+
+Oh, yeah! Just remembered that Sumo was the one with Max who saw DaddybStar for the first time. Which is a very good reason for why he wouldn’t cast out Max on that social media post. Should have known something was afoot there. Duh.
+
+———
+
+Awww, some nice culmination stuff. And oooh. Hehehe. Christian Fierce, dayum.
 
 ### Ending Thoughts
 
