@@ -57,7 +57,7 @@ Yes, thank you, Henri, for validating me 😅 Max is constantly living and worry
 ———
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Do you think I'm anxious?"
-He rubbed his lips a few times. "I would never say that," he said</button>
+He rubbed his lips a few times. "I would never say that," he said.</button>
 
 Hah! The more you think, the more naturally anxious you are. So yeah, Max, floating megabrain/DoF, let's just say, I think you should be taking long walks in nature every hour LOL
 
@@ -116,6 +116,34 @@ Also, wanna bet the mom is lingering behind this call and heard all that?
 ### C9
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">She got out of the car and I did the same if only to get a better view of her bottom as it swayed towards the stadium.</button>
+
+Not gonna lie, that pissed me off. We were in a good flow and suddenly, the passage ended with this, completely unrelated to what was just happening. It feels demeaning. Max is less woman-crazy than books 1 and 2 but still irritatingly sleazy at random points in time.
+
+### C13
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“But Relationism, right, as a manager it's like I'm saying to my players okay I trust you and believe in you and you can interpret the general principles I give you. Right? It's more human. And as a player, when you're in the middle of the blob you've got to focus.“</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“…You've got to be in your blob being part of the blob otherwise the blob collapses."</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…the pandemic again and I thought the season would be cancelled in a couple of weeks and there was no-one at the stadiums, we would be playing a 1-blob-1 formation…</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Dan had a dreamy look about him. "I can't wait to get in the blob."</button>
+
+This whole section is filled with yearning and is hilarious because I keep imagining blobs of slimes in Dragon Quest games 😆
+
+———
+
+Ok, I finally understood that scene where Sunday came to the office to lie about his hamstring! Max’s attitude had switched from flying off the handle at him to being all weirdly gleeful? And it seemed related to how Youngster had been hiding in wait for Sunday to send him to Dean... But now, I got that it meant the team was looking out for the new guys and Max thought that was cute 😅 Which, fair, hahaha.
+
+### C14
+
+Awwwww, ☺️. I am liking all the new possibilities for Pascal, the coaching course and Relationism, while he’s forced to sit out. Lots of potential progression for him ☺️☺️
+
+Ooh, I really am liking all the things Max is asking him to do! Learning Spanish for Foquita!
+
+———
+
+Oh, just saw the table data, and Youngster is now 20 🥹 What the heck, he was only like 16 a week ago 🫠 He’s no longer that young teenager that has to be protected 😭 Huh, Pascal is 20 too. I thought he was a year older.
 
 ### Ending Thoughts
 
