@@ -1,9 +1,9 @@
 ---
-series_name: "Player Manager - A Sports Progression Fantasy"
+series_name: "Player Manager"
 series_order: 1
 title: "A Review of Ted Steel's 'Player Manager'"
 short_title: "PM 1"
-description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
+description: "A grounded sports progression fantasy about a smart-ass guy that gains a football-based system. Best part, the relationship building."
 date: 2026-10-13
 read_on: 2026-11-12
 auth: Ted Steel
@@ -11,7 +11,7 @@ categories: [book-reviews]
 review: A
 weight: 100030
 serieswordcount: 2600000
-name: "Player Manager - A Sports Progression Fantasy"
+name: "Player Manager"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
