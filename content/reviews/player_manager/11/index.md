@@ -77,9 +77,45 @@ On a side note, this is as fun as it can be for me purely because I’m reading 
 
 ———
 
-More significantly, Youngster had a look on his face, one I knew very well. It was one he'd learned from me. He was staring across the halfway line at his opponents and he wasn't seeing the famous yellow and green shirts, he was seeing a load of idiots he was about to swat aside.
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">More significantly, Youngster had a look on his face, one I knew very well. It was one he'd learned from me. He was staring across the halfway line at his opponents and he wasn't seeing the famous yellow and green shirts, he was seeing a load of idiots he was about to swat aside.</button>
 
 Ahhhh, he’s copying Max! It’s so freaking heartwarming to see how much he internalised Max’s football things and used them to be amazing, eeeeee 😆😆
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Aw, babes. Let me get you the neck pillow so you can wipe your eyes."</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"He's so good, though. He's just good. He learns this shit then goes to help in a food bank. Do you know what I mean?"</button>
+
+Noooo, don’t make me cry 🙈 I don’t want Youngster to be sold because he’s just that good, wahh 😭🙈
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Brazil fell into a low block. Guess who knew what to do?</button>
+
+Omaigod! Youngster!! This is too exciting, ahhh 🫣🫣🫣
+
+———
+
+And now, no, Youngster, noooooo 🙈 Ahh, the high and rollercoaster-ness of this chapter 🙌
+
+### C8
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Finally, he did a tiny smile. "Because of my sinful pride."</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…his Decisions score went green. Youngster was now Decisions 12.</button>
+
+Omaigod, how did this chapter top the previous? How, wha??
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Youngster cry-laughed, nodded, and his Decisions score hit 13.</button>
+
+Ahhhhh!! 😩🙌
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Because he's my boy."</button>
+
+Arghhhh!!🫠😵😩🤌🙌
+
+Also, wanna bet the mom is lingering behind this call and heard all that?
+
+### C9
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">She got out of the car and I did the same if only to get a better view of her bottom as it swayed towards the stadium.</button>
 
 ### Ending Thoughts
 
