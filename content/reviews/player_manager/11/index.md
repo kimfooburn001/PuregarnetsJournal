@@ -4,8 +4,8 @@ series_order: 11
 title: "A Review of Ted Steel's 'Player Manager 11'"
 short_title: "PM 11"
 description: 
-date: 2026-12-
-read_on: 2026-09-22
+date: 2026-12-19
+read_on: 2026-09-25
 auth: Ted Steel
 categories: [book-reviews]
 review: A
@@ -32,9 +32,59 @@ read_through:
 
 ### C2
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…the keeper flew up like a dolphin exploding from the sea and tipped the ball over the bar.</button>
+Huh, this is interesting. It feels properly international now. The vibes, the language and the culture are so different from England.
 
+### C3
 
+Aww, c’mon, where’s the rest of that playground scene?? 🥺 It was getting good and exciting, and we don’t get the culmination of it? I wanted to see Max being cool and teens being all hero-worshippy 😫 Just a paragraph would be fine!
+
+———
+
+Shown up by the author 😂 We got that scene bit as a retelling by Max to the others back in Chester 😂
+
+### C4
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Of course you are trying to create some football while we berate you for not being present. How can you be present when you are living four years in the future?</button>
+
+Yes, thank you, Henri, for validating me 😅 Max is constantly living and worrying about things years in the future. Would like more scenes of the good things happening in the present 😅
+
+### C6 He Do Opposite
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Sometimes I see it bubbling up in you. Days go by where you watch our training sessions and it seems to me you are not looking at the way we are but the way we could be. Then it erupts! 'We're doing the sweeper system!' Or after weeks of some internal agony you stand in front of us and you cry, megashrimp!"</button>
+
+😂😂 Man, these beginning chapters for Book 11 are the best I’ve read for this series so far. It’s been so much fun and I was completely hooked!
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Do you think I'm anxious?"
+He rubbed his lips a few times. "I would never say that," he said</button>
+
+Hah! The more you think, the more naturally anxious you are. So yeah, Max, floating megabrain/DoF, let's just say, I think you should be taking long walks in nature every hour LOL
+
+———
+
+Omaigosh, the author is diving deep into addressing my complaints of Max living in the future waaay too much! This is wild, like he predicted what is happening in my brain and then, doing something about it 🙌😆 And my issue was something so intangible too. I was trying to pinpoint why certain sections of the books felt not as nice to read and it was because Max never really took the time to enjoy things. He would move straight to planning for something in the future 😂
+
+———
+
+Man, I loved this chapter. It feels like Max learned something new, cool, interesting, very Max, and it's able to do something wild with it in Chester! It suddenly feels like genuine progression in Max's football, and I love that! I am reminded of “Let It Happen," where everyone danced their way through the game and it was really, really fun.
+
+### C7
+
+Ahhhh, this summer of Max is just way too fun! I feel like we got a ton of new worldbuilding because we aren’t in England and Max isn’t in some new club fighting against everyone. And Youngster!
+
+On a side note, this is as fun as it can be for me purely because I’m reading online and can swiftly highlight a text and use Google Translate, which helps with the immersion because I’m not bouncing off wondering what they say.
+
+———
+
+More significantly, Youngster had a look on his face, one I knew very well. It was one he'd learned from me. He was staring across the halfway line at his opponents and he wasn't seeing the famous yellow and green shirts, he was seeing a load of idiots he was about to swat aside.
+
+Ahhhh, he’s copying Max! It’s so freaking heartwarming to see how much he internalised Max’s football things and used them to be amazing, eeeeee 😆😆
 
 ### Ending Thoughts
 
+I think this is my favourite book in the series! The first half was amazing with new things that I learnt and the vibe is optimistic-ish. New friends, new possibilities – it felt like the world opened up 😆
+
+I also loved that there were no dangers or grudges around every corner and it felt like everyone there had a love of football that crossed nationalities. Max also had no responsibilities and could just be happy to play with football. Add in some opportunities for Max to show some Max Best to new, unknowing people; that was nice. The start of the league and Max’s new Maxterplan meeting were great too. I really liked how much better he got at doing it, so it’s easier to follow. And Pascal, haha.
+
+On to the next!
