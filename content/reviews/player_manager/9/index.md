@@ -56,7 +56,7 @@ Sigh. And there Max goes again, just casually being a self-entitled spoilt brat,
 
 I guess I also have another criticism: it's too obvious, structured, or predictable what themes the author wants to use. Like, the author will talk about some lesson or quote from a side character, and Max will immediately latch onto it randomly. Or Max will have a problem, and someone will provide an answer completely unrelated to the problem—maybe they were just talking randomly. 
 
-It feels too intentional and not organic, you know what I mean? It immediately made me feel that this is a book written by someone and not real haha. So it's the same with this relationistic thing. I feel it will become important within this book, and I would like it to be more spread out. (Edit: nope, the author is getting better and better at making things happen more organically over a longer space of time 👍👍)
+It feels too intentional and not organic, you know what I mean? It immediately made me feel that this is a book written by someone and not real haha. So it's the same with this relationistic thing. I feel it will become important within this book, and I would like it to be more spread out. (Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">nope, the author is getting better and better at making things happen more organically over a longer space of time 👍👍</button>)
 
 ———
 
@@ -66,7 +66,7 @@ It feels too intentional and not organic, you know what I mean? It immediately m
 
 Ah well, all of Max’s annoying flaws are always mitigated by scenes like this ☺️
 
-Random thought, but I think I like Max when he’s injured/stressed/down because he’s more rootable than cocky, mouthing off/asking for it/preachy Max 😅 The book where he was recovering from the coma—keeping his head down, thinking before doing—was a lot more likeable 👍😅 (Edit: So apparently he was quite stressed this book, but being such an unreliable narrator, I never realised it lol. He was actually nicer to read about, though. So my feelings still stand—I did like him a lot this book 😂)
+Random thought, but I think I like Max when he’s injured/stressed/down because he’s more rootable than cocky, mouthing off/asking for it/preachy Max 😅 The book where he was recovering from the coma—keeping his head down, thinking before doing—was a lot more likeable 👍😅 (Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">So apparently he was quite stressed this book, but being such an unreliable narrator, I never realised it lol. He was actually nicer to read about, though. So my feelings still stand—I did like him a lot this book 😂</button>)
 
 ### C3
 
@@ -134,7 +134,7 @@ Sorry, Ray, impressive guesses, but Max was constrained by the curse and not bec
 
 Hmm, the way he talked at the end of the podcast, Ray felt like a preachy Max to me, though 🙂‍↕️
 
-(Edit: Okay, I understand now that Max really is an unreliable narrator. He disses fans, wants to buy clubs and all that, and says it’s for himself, a last chance, a backup plan, etc. etc., but honestly, it’s for Chester haha 😂 All these things he does really are to build up Chester, no matter what words he thinks on the page or says to others. Because he gets so emotional about it, and he wouldn’t if he didn’t care. It makes sense after watching that video they put up at the Fan Forum.)
+(Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Okay, I understand now that Max really is an unreliable narrator. He disses fans, wants to buy clubs and all that, and says it’s for himself, a last chance, a backup plan, etc. etc., but honestly, it’s for Chester haha 😂 All these things he does really are to build up Chester, no matter what words he thinks on the page or says to others. Because he gets so emotional about it, and he wouldn’t if he didn’t care. It makes sense after watching that video they put up at the Fan Forum.</button>)
 
 ———
 
