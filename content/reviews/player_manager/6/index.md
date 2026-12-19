@@ -4,7 +4,7 @@ series_order: 6
 title: "A Review of Ted Steel's 'Player Manager 6'"
 short_title: "PM 6"
 description: 
-date: 2026-12-06
+date: 2026-12-18
 read_on: 2026-09-18
 auth: Ted Steel
 categories: [book-reviews]
