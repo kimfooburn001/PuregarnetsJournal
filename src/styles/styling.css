@@ -672,7 +672,7 @@
 }
 
 .spoiler:not(.is-revealed)::selection,
-.spoiler:not(.is-revealed) *::selection { {
+.spoiler:not(.is-revealed) *::selection  {
   color: var(--color-green-600);
   background-color: var(--color-green-600);
 }
