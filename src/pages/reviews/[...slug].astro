@@ -347,6 +347,22 @@ const reviewMarkdown =
       const readDate = document.querySelector('#review-read-date')?.parentElement;
       const article = document.querySelector('.review-article');
       if (article) {
+        article.querySelectorAll('button.spoiler').forEach((button) => {
+          const spoiler = document.createElement('span');
+          for (const attribute of button.attributes) {
+            spoiler.setAttribute(attribute.name, attribute.value);
+          }
+          spoiler.setAttribute('role', 'button');
+          spoiler.setAttribute('tabindex', '0');
+          spoiler.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              spoiler.click();
+            }
+          });
+          button.replaceWith(spoiler);
+        });
+
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
 
         const h3Sample = document.createElement('h3');
