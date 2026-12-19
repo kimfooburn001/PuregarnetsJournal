@@ -636,33 +636,21 @@
 }
 
 .spoiler {
-  position: relative;
-  background: transparent;
+  background-color: var(--color-green-600);
+  color: var(--color-green-600);
   border: none;
   margin: 0;
-  padding: 0;
-  color: inherit;
+  padding: 0.25em 0.08em;
   font: inherit;
   cursor: pointer;
-
   display: inline;
   text-align: inherit;
   vertical-align: baseline;
-
-  @apply bg-green-600 text-green-600;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   transition:
     color 0.35s ease,
     background-color 0.35s ease;
-}
-
-.spoiler::after {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background-color: var(--color-green-600);
-  pointer-events: auto;
-  transition: opacity 0.35s ease;
 }
 
 .spoiler:not(.is-revealed)::selection,
@@ -674,11 +662,6 @@
 .spoiler.is-revealed {
   background-color: transparent;
   color: inherit;
-}
-
-.spoiler.is-revealed::after {
-  opacity: 0;
-  pointer-events: none;
 }
 
 .review-outline-list,
