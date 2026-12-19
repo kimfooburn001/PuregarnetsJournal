@@ -664,6 +664,15 @@
   color: inherit;
 }
 
+.spoiler > span {
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.spoiler.is-revealed > span {
+  opacity: 1;
+}
+
 .review-outline-list,
 .review-outline-children {
   display: flex;
