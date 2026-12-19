@@ -9,7 +9,7 @@ read_on: 2026-09-25
 auth: Ted Steel
 categories: [book-reviews]
 review: A
-weight: 100039
+weight: 100040
 serieswordcount: 
 name: "Player Manager 11"
 links:
