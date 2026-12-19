@@ -438,7 +438,10 @@ const reviewMarkdown =
             setExpanded(toggle.getAttribute('aria-expanded') !== 'true');
           });
 
-          sectionControls.set(wrapper, () => setExpanded(true, false));
+          sectionControls.set(
+            wrapper,
+            (openFirstChild = false) => setExpanded(true, openFirstChild),
+          );
 
           setExpanded(initiallyExpanded, initiallyExpanded);
           return { wrapper, setExpanded };
@@ -523,7 +526,8 @@ const reviewMarkdown =
               `no-under ${levelClass} text-green-300! underline hover:text-green-400!`;
             link.addEventListener('click', () => {
               const sections = [];
-              let section = heading.closest('.review-section');
+              const selectedSection = heading.closest('.review-section');
+              let section = selectedSection;
 
               while (section) {
                 sections.push(section);
@@ -532,7 +536,9 @@ const reviewMarkdown =
 
               // Expand from the outermost parent down to the selected section.
               sections.reverse().forEach((section) => {
-                sectionControls.get(section)?.();
+                const openFirstChild =
+                  heading.tagName === 'H2' && section === selectedSection;
+                sectionControls.get(section)?.(openFirstChild);
               });
             });
 
