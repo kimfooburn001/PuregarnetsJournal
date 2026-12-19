@@ -9,7 +9,7 @@ read_on: 2026-09-20
 auth: Ted Steel
 categories: [book-reviews]
 review: A
-weight: 100037
+weight: 100038
 serieswordcount: 
 name: "Player Manager 9"
 links:
