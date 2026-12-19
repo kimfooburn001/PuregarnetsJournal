@@ -142,9 +142,9 @@ Oh no, they bought Bradford City. What about Carl and Aff? Are they going to get
 
 ### C15
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"You've used him in almost every position on the pitch. You'll miss him when he's gone."</button>)
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"You've used him in almost every position on the pitch. You'll miss him when he's gone."</button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Best smiled. "I miss him already. No, that's terrible. Embargo that forever. “</button>)
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Best smiled. "I miss him already. No, that's terrible. Embargo that forever. “</button>
 
 Ngh, my heart, more beloved players gone 🥺 Then, I think back to Max saying about building a home for his OGs, a home for his mom and my eyes teared back up because it’s too damn sad for the people who helped and fought together for him to be left out of the club because they would not be able to keep up 😭😭😭
 
