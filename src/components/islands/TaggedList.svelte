@@ -154,7 +154,7 @@
             ? b[dateField].localeCompare(a[dateField])
             : a[dateField].localeCompare(b[dateField]);
 
-        return dateOrder || b.name.localeCompare(a.name);
+        return dateOrder || b.name.localeCompare(a.name, undefined, { numeric: true });
       });
   });
 
