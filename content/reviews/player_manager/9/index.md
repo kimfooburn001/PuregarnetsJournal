@@ -4,7 +4,7 @@ series_order: 9
 title: "A Review of Ted Steel's 'Player Manager 9'"
 short_title: "PM 9"
 description: 
-date: 2026-12-18
+date: 2026-12-19
 read_on: 2026-09-20
 auth: Ted Steel
 categories: [book-reviews]
