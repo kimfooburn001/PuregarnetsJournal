@@ -636,7 +636,6 @@
 }
 
 .spoiler {
-  /* Keep button semantics */
   position: relative;
   background: transparent;
   border: none;
@@ -646,15 +645,10 @@
   font: inherit;
   cursor: pointer;
 
-  /* Important: this lets the parent control alignment */
   display: inline;
-  width: auto;
   text-align: inherit;
   vertical-align: baseline;
 
-  /* Hidden state */
-  /* color: #484842;
-  background-color: #484842; */
   @apply bg-green-600 text-green-600;
   transition:
     color 0.35s ease,
@@ -667,7 +661,7 @@
   z-index: 1;
   inset: 0;
   background-color: var(--color-green-600);
-  pointer-events: none;
+  pointer-events: auto;
   transition: opacity 0.35s ease;
 }
 
@@ -684,6 +678,7 @@
 
 .spoiler.is-revealed::after {
   opacity: 0;
+  pointer-events: none;
 }
 
 .review-outline-list,
