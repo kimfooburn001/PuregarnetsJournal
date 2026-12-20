@@ -125,9 +125,9 @@ I’m not crying; you’re crying 😭
 
 Say, with this blob ball, I wonder if this means the max-ceiling-ed players can be kept on longer?
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">COUNTER-PRESS yelled some text, and the mood was triumphant.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"><strong>COUNTER-PRESS</strong> yelled some text, and the mood was triumphant.</button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">RAPID RECOVERY, it screamed, making me clench my fist.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"><strong>RAPID RECOVERY</strong>, it screamed, making me clench my fist.</button>
 > 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Fucking imps," I said, cackling. They didn't have a game to base Relationism on so they'd turned my brain into fucking Candy Crush!</button>
 
