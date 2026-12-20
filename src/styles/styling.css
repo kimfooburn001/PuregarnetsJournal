@@ -653,8 +653,8 @@
     background-color 0.35s ease;
 }
 
-.review-article strong,
-.review-article em {
+.blog-post .review-article strong,
+.blog-post .review-article em {
    color: inherit;
  }
 
