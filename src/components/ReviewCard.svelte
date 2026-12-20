@@ -260,6 +260,13 @@
     const measure = () => {
      if (!cardEl || !imgEl || !descriptionEl) return;
 
+     const descriptionPanel = descriptionEl.parentElement;
+       if (!descriptionPanel) return;
+
+      // Measure the description without a clamp, then fit it to the space
+      // left in the panel after the title and tags.
+      descriptionEl.style.setProperty('--description-line-limit', '999');
+
       // Check the card's natural height with the normal description size.
       descriptionEl.classList.remove('text-lg', 'sm:text-base');
       descriptionEl.classList.add('text-xl', 'sm:text-lg');
@@ -275,6 +282,31 @@
       descriptionEl.classList.toggle('sm:text-lg', !tooTall);
       descriptionEl.classList.toggle('text-lg', tooTall);
       descriptionEl.classList.toggle('sm:text-base', tooTall);
+
+      const panelStyle = getComputedStyle(descriptionPanel);
+      const fixedContentHeight = [...descriptionPanel.children]
+        .filter((child) => child !== descriptionEl)
+        .reduce((height, child) => {
+          const style = getComputedStyle(child);
+          return height + child.getBoundingClientRect().height
+            + parseFloat(style.marginTop)
+            + parseFloat(style.marginBottom);
+        }, 0);
+      const verticalPadding =
+        parseFloat(panelStyle.paddingTop) + parseFloat(panelStyle.paddingBottom);
+      const descriptionStyle = getComputedStyle(descriptionEl);
+      const lineHeight =
+        parseFloat(descriptionStyle.lineHeight) ||
+        parseFloat(descriptionStyle.fontSize) * 1.2;
+      const availableHeight =
+        imgEl.getBoundingClientRect().height -
+        verticalPadding -
+        fixedContentHeight;
+
+      descriptionEl.style.setProperty(
+        '--description-line-limit',
+        String(Math.max(1, Math.floor(availableHeight / lineHeight))),
+      );
     };
 
     measure();
@@ -636,6 +668,13 @@
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .wide-card-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--description-line-limit, 999);
     overflow: hidden;
   }
   /* The parent .fancy_card rule applies transform-style: preserve-3d to ALL
