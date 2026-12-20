@@ -60,8 +60,9 @@ Yes, thank you, Henri, for validating me 😅 Max is constantly living and worry
 
 ———
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Do you think I'm anxious?"
-He rubbed his lips a few times. "I would never say that," he said.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Do you think I'm anxious?" He rubbed his lips a few times.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"I would never say that," he said.</button>
 
 Hah! The more you think, the more naturally anxious you are. So yeah, Max, floating megabrain/DoF, let's just say, I think you should be taking long walks in nature every hour LOL
 
