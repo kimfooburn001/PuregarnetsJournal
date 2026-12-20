@@ -2,6 +2,32 @@ import type { CollectionEntry } from 'astro:content';
 
 type ReviewEntry = CollectionEntry<'reviews'>;
 
+export function extractReviewBlurb(body?: string): string | undefined {
+  if (!body) return undefined;
+
+  const lines = body.split(/\r?\n/);
+  const blurbStart = lines.findIndex((line) => /^##\s+Blurb\s*$/i.test(line));
+  if (blurbStart === -1) return undefined;
+
+  const nextHeading = lines.findIndex(
+    (line, index) => index > blurbStart && /^#{1,6}\s+/.test(line),
+  );
+  const markdown = lines
+    .slice(blurbStart + 1, nextHeading === -1 ? undefined : nextHeading)
+    .join('\n');
+
+  const text = markdown
+    .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/<[^>]*>/g, '')
+    .replace(/^\s*>\s?/gm, '')
+    .replace(/[*_~`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  return text || undefined;
+}
+
 /**
  * For sequel entries, use the series_order 1 entry as the fallback source
  * for inheritable fields that were omitted from the sequel's front matter.
