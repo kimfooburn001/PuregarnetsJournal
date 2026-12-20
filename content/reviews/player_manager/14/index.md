@@ -144,5 +144,65 @@ So I got stressed out here because of Chelli’s emergency contact with Ruth. Bu
 
 Yeah, completely the wrong type of emergency 😅 I also kind of teared up too 🙂‍↕️
 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"><strong>RUTH</strong><br /> 
+It's because Nasa has been toiling for a year and he has done it for his mother, same as Max, and Max has seen for himself that he is helping mums everywhere.</button>
+
+Ugh, I’m not crying; you are 😭😭😭
+
+Side tangent, it's interesting to note that it is the people who are less well-off that are more religious because that makes sense, doesn’t it? Who else to hold on to get through tough times than a higher being? I wonder if this will make Max more determined to go into the slums-ish areas to get his footballers while Nick isn’t there to stop him 😅
+
+### C12
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">A man was sprinting all the way across the park and it was clear he was coming towards us.</button>
+
+A bunch of kids are just playing football, minding their own business, all chill and having fun. And then, bam, this adult lunatic man is just anime sprinting across the park to them in real life. He is so dumb but so hilarious to imagine. And to think most young kids in Chester will have that experience 😂
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Max crossed the entire field faster than I go upstairs in my house, but then in the last few steps slowed to a crawl and pretended to ignore us.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But he had really sprinted crazily far in almost no time and needed a moment to catch himself. He had his hands on his knees.</button>
+
+Seriously, Max, your image to a random stranger is totally gone hahaha. You really do look like a nutjob to outsiders 🤣 I also just want to comment here that I did not realise Brits have the most fun and humorous writing.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Argh! Max was in a good mood…
+<br /><br />
+But Max had gone rogue and already burst into our house.
+<br /><br />
+Oh, God. He was hyper.</button>
+
+Aww, I love that even a U-16 Chester’s girl that was scouted a year earlier but not mentioned in the text before knows Max so well haha. It’s nice.
+
+———
+
+Man, that was a smudge on the goodness of this chapter. From what I got from that scene with Matt Rush and Pascal, Matt was maybe nervous and was trying to do some banter with Pascal, who’s in his age group, to bond after an adrenaline-filled match. It might be the only way he knows how to connect with his fellow players. I mean, who knows, right? It must be damn alarming to have his boss and manager suddenly blow up at him with no warning. Was there no orientation before he joined Chester?
+
+### C13
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">The Henrilluminati would acquire one or two new teams, or none.</button>
+
+The what now? 😂
+
+### C14
+
+Thank goodness, nobody is moving and it’s all in Max’s paranoid head.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">The match restarts and both Best and Ken Malpas are waving their arms like birds trying to attract a mate.</button>
+
+The wittiness of the author to paint action is just 😩🤌
+
+### C16
+
+I just realised I’m at the end of Player Manager, nooo. I thought I had 21 books, and then only I will get to Soccer Supremo. I misjudged by 7 books 😩 The end is in sight instead of being in some nebulous future 😭
+
+———
+
+Benny and Nick???? 👀
+
+Oh man, he didn’t take it, gah, that was heart pounding 🫠
+
 ### Ending Thoughts
 
+Wow, the end of Player Manager. Only 7 books left 😩 Ok, so I was excited about the summer in another part of the world, but we didn’t get much of their regular players there because Max hijacked the entire team. Would have liked some bonding to make it more interesting because the actual matches were kind of boring. It also felt a bit more like a collection of side stories this time around.
