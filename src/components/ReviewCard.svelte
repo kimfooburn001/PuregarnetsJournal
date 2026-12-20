@@ -681,6 +681,7 @@
     -webkit-box-orient: vertical;
     -webkit-line-clamp: var(--description-line-limit, 999);
     overflow: hidden;
+    flex-shrink: 0;
   }
   /* The parent .fancy_card rule applies transform-style: preserve-3d to ALL
      descendants, which causes 3D-rotated overlay layers inside card_rotator
