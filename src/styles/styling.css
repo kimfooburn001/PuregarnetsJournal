@@ -653,9 +653,10 @@
     background-color 0.35s ease;
 }
 
-.spoiler strong {
-  color: inherit;
-}
+.review-article strong,
+.review-article em {
+   color: inherit;
+ }
 
 .spoiler:not(.is-revealed)::selection,
 .spoiler:not(.is-revealed) *::selection  {
