@@ -44,7 +44,7 @@ Awww, that is so cute. Emma’s reactions whenever Max cracks a smile are just s
 
 ———
 
-Wow, I hated the code names in the next chapter until I read, reread and reread to understand who is who. I still don’t know who is Two (Edit from many chapters later: it’s Carl! No idea he was half American. I thought Two was a new signing from Max’s coma for half this chapter). Anyway, wowwow, I am loving the insights in the chapter. And it’s crazy that Sam’s a complete convert! The character divergence haha😆
+Wow, I hated the code names in the next chapter until I read, reread and reread to understand who is who. I still don’t know who is Two (Edit from many chapters later: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">It’s Carl! No idea he was half American. I thought Two was a new signing from Max’s coma for half this chapter</button>). Anyway, wowwow, I am loving the insights in the chapter. And it’s crazy that Sam’s a complete convert! The character divergence haha😆
 
 And I can’t help but smile helplessly because, of course, the high-ceiling people he picked would want to stay. Like, duh, right? Having someone like Max, who’s intense and charismatic on a good day, pouring all that belief and good feelings into you—no shit they will want to stay. It’s wild reading from Max’s POV and seeing how blasé and normal he and everyone seemingly feel about being sold off from their home when they get good.
 
