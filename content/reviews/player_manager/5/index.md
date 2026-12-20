@@ -82,7 +82,7 @@ Really, really crying 😩
 
 ———
 
-Being old, his curly hair was receding, but only at the sides, above the temples—the rest was intact. He was one of those guys who would end up with a wispy, central, cotton-candy patch, an oasis of joy on an otherwise lifeless, barren moon.
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Being old, his curly hair was receding, but only at the sides, above the temples—the rest was intact. He was one of those guys who would end up with a wispy, central, cotton-candy patch, an oasis of joy on an otherwise lifeless, barren moon.</button>
 
 Such imaginative description goodness 😂
 
@@ -102,7 +102,7 @@ The other thing beginning to bother me as very likely to blow up in Max’s face
 
 ———
 
-Omaigosh, Dean, Dean my dude, what the heck 😂 You are wild. So _this is who you really are?? Do you really think of yourself this way 😅😂
+Omaigosh, Dean, Dean my dude, what the heck 😂 You are wild. So <em>this</em> is who you really are?? Do you really think of yourself this way 😅😂
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I am a sick man, I am a wicked man. I am an unattractive man. My undiagnosed neuroses are legion, but I choose to believe they compete with each other rather than their host, leaving me able to muddle through as a somewhat functional member of society. I lie awake wondering what I’ll get wrong next. Daily life with all its mundanity is joyless and solitary. My office is a cave burrowed into the side of another cave. Everyone I meet despises me, and I despise them for being justified.</button>
 >
