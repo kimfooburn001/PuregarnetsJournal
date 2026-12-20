@@ -9,7 +9,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TaggedList from '../../components/islands/TaggedList.svelte';
 import type { TaggedEntry, TaggedPost } from '../../components/islands/TaggedList.svelte';
 import { resolveCover, resolveReviewCover } from '../../lib/covers';
-import { resolveSeriesReviewData } from '../../lib/review-series';
+import {
+  extractReviewBlurb,
+  resolveSeriesReviewData,
+} from '../../lib/review-series';
 import type { Post, ReviewTier } from '../../lib/types';
 import {
   BOOK_TAG,
@@ -54,6 +57,10 @@ const reviewEntries = await getCollection('reviews');
 const reviewPosts: TaggedEntry[] = await Promise.all(
   reviewEntries.map(async (entry) => {
     const data = resolveSeriesReviewData(entry, reviewEntries);
+    const description =
+      entry.data.series_name && !entry.data.tags.includes('series')
+        ? extractReviewBlurb(entry.body) ?? data.description
+        : data.description;
     const cover = await resolveReviewCover(entry);
     const reviewPath = withBase(`/reviews/${entry.id}/`);
     const tags = new Set([...data.tags].map((tag) => tag.toLowerCase()));
@@ -81,8 +88,8 @@ const reviewPosts: TaggedEntry[] = await Promise.all(
       tags: [...tags],
       serieswordcount: data.serieswordcount,
       links: Object.entries(data.links).map(([name, link]) => ({ name, link })),
-      sentence: data.description,
-      description: data.description,
+      sentence: description,
+      description,
       search_term: `${data.auth} ${data.name} ${data.search_terms}`.toLowerCase(),
       img: cover.src,
       cover: { srcset: cover.srcset },
@@ -96,7 +103,7 @@ const reviewPosts: TaggedEntry[] = await Promise.all(
       date: reviewPost.date,
       readDate: (data.read_on ?? data.date).toISOString(),
       tags: ['book-review'],
-      description: reviewPost.description,
+      description,
       reviewPost,
     };
   }),
