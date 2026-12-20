@@ -109,6 +109,30 @@ I never got that emotion when reading those scenes. I thought he was genuinely f
 
 ### C12
 
+What? What?? Max’s mom has football club connections? To Manchester United? And that's why Max supported them before? Omaigosh, Max lore! What is with this hidden past, protagonist shit? 😆
+
+———
+
+Oh, nahhh. It was a sending-out-to-everyone-and-hoping-for-a-reply kind of thing. But huh. Why would she do that? Max said before that she tried to use football to bond with him, but this letter is about when he was a baby and had no interest in sports yet. 🤔🤔🤔
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Thank you, Peter." Suddenly, the bathtub of emotion was full and pouring out the sides. “I thought I'd never see her like that again. It's such a relief. Such a relief. I got my mum back for a few minutes."</button>
+
+I’m not crying; you’re crying 😭
+
+### C13
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I hadn't done it - I had little to no control over what the individual players were doing. This blob was forming organically from the combinations of players on the pitch and what they thought was the right thing to do.</button>
+
+Say, with this blob ball, I wonder if this means the max-ceiling-ed players can be kept on longer?
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">COUNTER-PRESS yelled some text, and the mood was triumphant.</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">RAPID RECOVERY, it screamed, making me clench my fist.</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Fucking imps," I said, cackling. They didn't have a game to base Relationism on so they'd turned my brain into fucking Candy Crush!</button>
+
+Omaigosh, once Max said that, my mind immediately remembered all the times that male voice would state things in Candy Crush so theatrically 🤣
+
 ### Ending Thoughts
 
 I really am loving this series now ☺️ Well and truly hooked. Max is a lot more settled and less self-sabotaging because he learnt more ways to get what he wants, plus he has more people in his corner. So a lot of the stuff I didn’t like earlier, happen less frequently. And the stuff I do like happens more 😆
