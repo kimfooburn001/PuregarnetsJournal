@@ -65,7 +65,7 @@ Speaking of fan demographics—specifically young people like Wibrob idolising s
 I can’t help but smile at the thought of everyone being in a conspiracy to help Max deal with Pascal! It’s nice to think about the camaraderie. I’m just grinning throughout this whole thing haha
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Pascal stood up. "Do you need money? I have savings."</button>
-
+> 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">That made me blink. I went over to him and spread my arms and hugged the little shit.</button>
 
 That’s just cute 😆
