@@ -80,3 +80,18 @@ const {
     </nav>
   </div>
 )}
+
+<script>
+  function centerCurrentReview() {
+    document.querySelectorAll<HTMLElement>('.series-review-scroll').forEach((scroller) => {
+      const current = scroller.querySelector<HTMLElement>('a[aria-current="page"]');
+      if (!current) return;
+
+      scroller.scrollLeft =
+        current.offsetLeft + current.offsetWidth / 2 - scroller.clientWidth / 2;
+    });
+  }
+
+  centerCurrentReview();
+  document.addEventListener('astro:page-load', centerCurrentReview);
+</script>
