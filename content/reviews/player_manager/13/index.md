@@ -83,11 +83,57 @@ My favourite quote is that one where Max kept thinking about "what is home" and 
 
 Oof, Dan, punch me harder, why don’t you. Surprise, bamboozle attack! Max is down for the count. Out of the mouth of babes 🥹 Ahhh, this backstory with Dan is exactly what I want more of, what I adore in this series. I’m hungry for it; I will bite it out of the author’s hands 😍 Just getting to know each other and deepening the bonds of friendship. It just feels so real and tangible and we don’t get much of it in progression stories. On that note, I highly recommend Super Supportive for this type of relationship building 😩🤌
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"He got very fidgety. "I don't think I could hack it at another club. There's no way I'd fit in. I think... I think I don't want a normal football career. I want to stay at Chester and go to museums with Zach and Henri and listen to you do just utterly madteam talks and go ape if someone forgets to translate for Dani. And yeah okay it's cool other managers are interested in me but I'm not interested in them, boss. There's no-one like you." His eyes were getting red. "I don't want to go."</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">He got very fidgety. "I don't think I could hack it at another club. There's no way I'd fit in. I think... I think I don't want a normal football career. I want to stay at Chester and go to museums with Zach and Henri and listen to you do just utterly madteam talks and go ape if someone forgets to translate for Dani. And yeah okay it's cool other managers are interested in me but I'm not interested in them, boss. There's no-one like you." His eyes were getting red. "I don't want to go."</button>
 
 Guh, I didn’t realise I could still get emotionally punched in the gut this far into the series 😭 And this is the culmination of creating such a safe and accepting culture in Chester, Max. They don’t want to leave.
 
 I remember the first time this was mentioned back when Max got the perk to show what players are thinking and if I remember correctly, Glen’s was something like, he likes it here and doesn’t want to leave. Now Dan is outright saying he doesn’t want to leave 😭
+
+### C7
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">'Jesus,' I say, because who thinks like this? Serial killers, maybe.</button>
+
+The Bestball progression is so effing satisfying 😩 Developing things to do before the match to manage different emotional states and the completely different outlook compared to positional play—this is so cool dangit 😩 Is it happening in real life or just in this series? I know it exists but is it being adopted by clubs? Ahhh, so cool!
+
+### C12
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Christian Fierce had Determination 20, but it was pretty shocking to see that Dan Badford had a score of 19. I rested my cheek on my bicep while memories bubbled and frothed around me along with the chlorinated water. It made sense, didn't it? Sam Topps had always loved Dan. I didn't need to scout Sam again to know he had high Determination. He had somehow known Dan was harder than he looked, had found a kindred spirit in the fashion-conscious young slouch.</button>
+
+Dan has somehow become a favourite character 😌 Surprising depths from an old side character. This book has some nice moments like this where I can’t help but smile at how much the characters grew since we first saw them ☺️☺️☺️
+
+### C14
+
+Duuuude, is Max trying to build a football empire or something? 😂 My heart dropped when he said Jackie is going. Then, as I read more, I realised, huh, are so many people going to the same place? Isn’t it going to become Chester C after Saltney’s Chester B then? Wow, haha. That just made me happy again. It’s like there will be a Chester in each division or something like that. But Mateo had a high interference score, no? Wonder if that is going to cause issues.
+
+### C16
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">It is a famous football star taking a year of his life to teach a big, slow-witted Welshman that he doesn't have to kick the ball to the ends of the earth every time it comes near him. Bestball is teamwork, togetherness, trusting your mates, being brave, being clever, and doing the right thing whether you get your reward or not.</button>
+
+Dylan, I'm so happy for you; you have grown so much from a bad place 🥹 Such beautiful writing, man. Good job. 🥹 Also, Bestball really is an apt name because that is all that Max loves.
+
+Now we have hints that Emma is in the chat. But who? Stoop??
+
+———
+
+Ooooh, Aff is going to tell! We’ll finally get who was screaming in the room at halftime to turn it around.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“…but then he got personal about you."
+<br /><br />
+“…I stood up and gave him a piece of my mind."</button
+
+Owh, was Aff that was shouting back? 👀
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Wester had a go back at me but then Carl gets up and he's got a volley. Never heard him like that. How many times have you come up with the genius plan to kick Max Best out of a match and how many times has he eaten your lunch? We can't beat him like that. If that's your level, how about you quit right here and now so we can get something out of this match?”</button>
+
+Dang, Carl 🙌😆
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who knows how to beat Best better than his own players? I should have asked them a week ago. I say that you're amazing but you won't play much longer. We need to play dead. Let you think we had given up. He didn't like that, nor did the rest.”</button>
+
+Oh, hello. Is what is happening what I’m thinking? No way. Did Max get beat by his own ex players in a form of togetherness, working together to beat Max using his own treasured values??? No wayy 😂😂
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“I said boss you need to act like it's all over, too. If you sit there looking miserable like you're waiting for the hangman, Best will sub himself off earlier and we'll have more time to attack.”</button>
+
+Omaigod 😂 This is the best trick in the entire series 😂👏👏 Max got beaten by a floating megabrain, himself 🤣🤣🤣
 
 ### Ending Thoughts
 
