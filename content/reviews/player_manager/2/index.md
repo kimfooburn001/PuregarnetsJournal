@@ -42,9 +42,9 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
 
 ### 1/9/2026 
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"><strong>Handling</strong><br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Jumping<br/> hat am I, a flea? Next!</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"><strong>Jumping</strong><br/> hat am I, a flea? Next!</button>
 
 This was so funny 🤣 Because it came right after several long paragraphs of Max seriously analysing his football attributes. The sense of comedic timing here haha
 
@@ -76,7 +76,7 @@ Man, that whole negotiation with Ian—oof, that was intense. It also, like, mad
 
 Also, this little snippet after the Browns received some good news:
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Shona leapt for joy—a star jump—silently. > Raffi got up, punched the air a few times, and let out a zero-decibel roar.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Shona leapt for joy—a star jump—silently. Raffi got up, punched the air a few times, and let out a zero-decibel roar.</button>
 
 Just made me smile so widely. The writing for that just paints such a cute picture—a star jump-silently and a zero-decibel roar, arghhh. Dang it, such combination of words, especially because they are adults who even have a kid, just makes me shake my fist at the sky from the overwhelming cuteness gah.
 
