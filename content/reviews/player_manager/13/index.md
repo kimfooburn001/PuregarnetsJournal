@@ -119,7 +119,7 @@ Ooooh, Aff is going to tell! We’ll finally get who was screaming in the room a
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“…but then he got personal about you."
 <br /><br />
-“…I stood up and gave him a piece of my mind."</button
+“…I stood up and gave him a piece of my mind."</button>
 
 Owh, was Aff that was shouting back? 👀
 
