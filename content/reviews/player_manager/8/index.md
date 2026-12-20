@@ -30,7 +30,7 @@ Max Best has led Chester FC to the National League North title; his team will no
 
 *Book 8 spoilers ahead! Decided to keep a record off Royal Road because once a book is stubbed, Idk what happens to the comments of those chapters 😅
 
-### Chapter 1
+### C1
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">...I asked him what it was like managing against you and he said it was like being caught in a trap and when you got out there was a bigger, deeper trap.</button>
 
@@ -38,7 +38,7 @@ Oh, that’s true—that is what it looks like from the opposite side, doesn’t
 
 Anyway, so this is what you guys were saying about liking the summaries of previous books after book 7! Fun haha. It’s combining an outside POV with Max in a publication sort of thing! Such an amazing idea 👏🙌 I didn’t remember which book the recaps supposedly get good in, so for the past couple of books, I was wondering if that was it 😂
 
-### Chapter 2
+### C2
 
 Ugh, the moment I was excited to read book 8 and I’m hit with Max flirting with some woman again in the very first scene. Thought he mellowed out of it. Sigh.
 
@@ -46,11 +46,11 @@ Ugh, the moment I was excited to read book 8 and I’m hit with Max flirting wit
 
 I just mentioned spending more time with the existing young people previously, and here Max does it with James and co 😆
 
-### Chapter 5
+### C5
 
 Overpowered GM! Goodness, she’s so witty, casually funny, and cute haha
 
-### Chapter 7
+### C7
 
 The new Maxterplan—sadly, it didn’t feel as wowza as the first one coming off a coma and still brand new to the team. Looks like we got new employees, but no names or introductions, which I wished we got, you know, to endear them to us.
 
@@ -64,7 +64,7 @@ There is no incentive to get to know each other deeper anymore now that Max has 
 
 Oof, broken arm. So ever since the guy was cold and then on July 1, so hot, yeeeah that was sus. And now this? Seems like foul play yo. Maybe I’m meant to think this way and there is a twist later, but for now, so sus.
 
-### Chapter 8
+### C8
 
 I feel like the author is a great predictor? High-level planner/outliner? Cause right after I complained about not having some genuine heart-to-hearts/real talk, we get one with Zach 😂 And find out why he became hot from cold on July 1 😂
 
@@ -106,7 +106,7 @@ So you know, then why do it, Max? 😅
 
 I am definitely smiling.
 
-### Chapter 9
+### C9
 
 So, hypocrite Max maybe? He keeps rooting for fan-owned clubs, but then he keeps insulting the fans about football with such derision lol. Like he wants all the good without the natural bad that comes with it. Kinda wish someone would call him out on it.
 
@@ -138,7 +138,7 @@ Yes, Max is back! Max and the youths are like, synergistic 🙌😆 The Max Best
 
 Max is back, Max is back! 😆
 
-### Chapter 11
+### C11
 
 Oh no. It’s SILK! again 🫠 It’s an important event that happened to multiple people, but I don’t get it nooo. All the references, all the multiple tropes (it seems just these being present is inherently a good thing? But for me, it doesn’t add anything to the play so I don’t get it 😩), the comments, the lines, the banter, the humour(?)—it’s not landing for me, so I’m just reading without understanding anything, why people are happy watching it, or why they feel such glee or anything. I don’t get it ahhhh 🫠🫠
 
@@ -166,7 +166,7 @@ Sun and moon—dang, those are some good metaphors, Max and Ted. Good prose! Err
 
 Guys, I love this, I adore this chapter, this is what I had been craving like a drug addict 😩🤌
 
-### Chapter 12
+### C12
 
 2 great chapters in a row? Ahhh
 
@@ -178,7 +178,7 @@ I am absolutely loving the outsider POVs here. And the way this explanation is d
 
 Hmmm, okay, normally I would be swept away, but this time reading what Max did from so far away in Angel’s POV, I didn’t feel as taken by his social media solution, not gonna lie. Maybe I got used to it? Or Angel was too far away from the nexus of the drama Max put on. Sad 😞 I wasn’t really convinced of his solution to Chunky. I think this might be a rare occasion where it might have hit harder from Max’s POV instead of an outsider POV. Cause I could have been swept up by his emotions haha.
 
-### Chapter 13
+### C13
 
 …sigh. Not a fan of including such big references because it gets preachy, and also, I never watched GoT or read it. My excitement basically dropped by half.
 
@@ -186,7 +186,7 @@ Hmmm, okay, normally I would be swept away, but this time reading what Max did f
 
 Oof, poor Pascal. C’mon Max, he’s a kid and he’s pretty isolated—yes, by his own doing of leaving the digs, but he’s pretty isolated and you were also his friend, you know. Though I guess he did try 🤷‍♀️
 
-### Chapter 14
+### C14
 
 Err, wha? I feel like I skipped a whole chapter. Last chap, they were winning and the vibes were on the up. Then in this one, Max is sulking because they lost 2-nil due to his players not doing things? That wasn’t shown? Weird whiplash. And I can’t get the transition from amazing to terrible performance, especially if it happened off-screen, which is a weird choice.
 
@@ -194,7 +194,7 @@ Err, wha? I feel like I skipped a whole chapter. Last chap, they were winning an
 
 Aww, Pascal’s really leaving? He’s being such an idiot. 🙄
 
-### Chapter 15
+### C15
 
 Wait, it’s the Epilogue already? This book is short. And yay! It was a scam! Pascal is staying 🙌
 
