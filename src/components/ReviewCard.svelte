@@ -283,6 +283,11 @@
       descriptionEl.classList.toggle('text-lg', tooTall);
       descriptionEl.classList.toggle('sm:text-base', tooTall);
 
+      const coverHeight = imgEl.getBoundingClientRect().height;
+      descriptionPanel.style.height = `${coverHeight}px`;
+      descriptionPanel.style.maxHeight = `${coverHeight}px`;
+      descriptionPanel.style.overflow = 'hidden';
+
       const panelStyle = getComputedStyle(descriptionPanel);
       const fixedContentHeight = [...descriptionPanel.children]
         .filter((child) => child !== descriptionEl)
@@ -299,7 +304,7 @@
         parseFloat(descriptionStyle.lineHeight) ||
         parseFloat(descriptionStyle.fontSize) * 1.2;
       const availableHeight =
-        imgEl.getBoundingClientRect().height -
+        coverHeight -
         verticalPadding -
         fixedContentHeight;
 
