@@ -24,7 +24,9 @@ read_through:
 
 ## Blurb
 
-Max Best has overcome adversity, financial inequality, and a bright yellow mohawk to give his football club, Chester FC, a squad with the talent to continue progressing in the league. With a formidable women's team, tons of young talent, and a brand-new training ground, things are looking up. Top of Max's mind, though, are the irresistible lure of cup glory and the shiny new object that is Relationism - a completely different way of playing the sport. Can he balance all his new interests while keeping all his old plates spinning?
+Max Best has overcome adversity, financial inequality, and a bright yellow mohawk to give his football club, Chester FC, a squad with the talent to continue progressing in the league. With a formidable women's team, tons of young talent, and a brand-new training ground, things are looking up. Top of Max's mind, though, are the irresistible lure of cup glory and the shiny new object that is Relationism - a completely different way of playing the sport. 
+
+Can he balance all his new interests while keeping all his old plates spinning?
 
 ## Real-Time Reactions
 
@@ -63,6 +65,49 @@ Okay, huh. So things didn’t go as planned with Bradford and we were told about
 ———
 
 I wonder what is up with Bradford? I thought with that halftime screaming match it might have been Raffi arguing and getting his way to play midfield. And to stop the hard tackling. But it seems not? (Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">🤣</button>)
+
+### C4
+
+Man, I am loving the training centre that I don’t remember the name of, and it’s future. I love that everyone trains there, and it’s so quick to just walk over. So we get more of the kids 😆 And it is lovely how stoked all the parents are. And Spectrum has grown so much! I love the change from how angry Max was against him to now, where Spectrum understands what Max wants with the kids. Just imagining what it will all look like when the stadium and the centre are all running properly— it feels full of togetherness and life well lived 😊
+
+### C5
+
+Somehow, I have grown to like BrokenGround 😂
+
+### C6
+
+Oh, dang! Max! 60 yards! That’s from the midfield, right? That’s far! Cool!
+
+### C7
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Youngster paused, rolled the ball backwards under his feet, and ran away down the touchline. He had taken half of the oppo out with one feint!</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I swear I saw him cackling.
+He wasn't the fastest player but to me he seemed to blaze up the touchline as fast as young Ronaldo. Youngster the mystery winger!</button>
+
+Youngster, this 16-year-old baby, my heart 😭
+
+### C9
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">'He's with me,' says Best. It makes no sense, it's not true, but it gets the blood pumping. I'm in the gang. I don't want to be in the gang, but now that I'm in the gang I'm proud to be in the gang.</button>
+
+Ah, BrokenGround, you are such a gift to this story. An angry army man who got tricked into liking Max and was given the wonderful opportunity to describe what Max is like from the POV of someone who hated him from the start. Plus, some nice and subtle character development, even.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I swallow hard. 'They're my family, Max. It's my unit. It's all I've got.'</button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I wonder what Best is thinking, wonder if he feels the same about Chester as I do about 3R. Probably not, right? He's got his girlfriend. He's got... Has he got anything else?</button>
+
+I’m not tearing up; you are 🥹 From this guy’s perspective and he should know what he’s talking about, Max doesn’t have anything else, does he? Never thought of it like that. Huh.
+
+Back to what I complained about previously, when I understood how much of an unreliable narrator Max was; this gave me another new angle to remind myself of it. He has no family to rely on since a young age, was poor, seemed to be the weird outcast in school and doesn’t seem to have any old friends. 
+
+All the good things he has now are because of football and that means Chester. And all the values he demands, Chesterness, which consists of people being supportive, open, kind, having the human connection and "togetherness." So that means these things are what he intrinsically wants for himself, aren’t they? And now I made myself even more sad for Max 😂
+
+It makes me reevaluate all those meltdowns and tantrums he had with the fans and the board, what with this unreliable narrator's view and the fact that Max treasures Chester. So the fans being mad at him, him always commenting on being sacked, the outburst of him pleading for a year of noninterference before deciding to sack him, and the anger at the board making bad decisions or the takeover attempt debacle—was he just scared?
+
+I never got that emotion when reading those scenes. I thought he was genuinely furious and was uncaring if he was sacked because he could go elsewhere. But now, I wonder if he was actually terrified of losing Chester and that emotion burst out as a manbaby outburst 🤔
+
+### C12
 
 ### Ending Thoughts
 
