@@ -24,7 +24,11 @@ read_through:
 
 ## Blurb
 
-After ten months of toil in England's fifth tier, player-manager Max Best led Chester into the football league by the narrowest of margins. Both men's and women's teams will move to the 4th tiers. The women look well set to continue their rise, especially if the Chesterness documentary is sold to a TV company. The men will start the season with the weakest team in League Two and a budget one-third as high as Gillingham, MK Dons, Carlisle United, and Bradford City, now owned by the Star family. Max has stated his intention to win the FA Youth Cup, he must develop the Bumpers Bank training ground, and he must reinforce his squad after several departures. The good news? He has a million pounds to spend. The bad news? A million ain't what it used to be.
+After ten months of toil in England's fifth tier, player-manager Max Best led Chester into the football league by the narrowest of margins. Both men's and women's teams will move to the 4th tiers. The women look well set to continue their rise, especially if the Chesterness documentary is sold to a TV company. The men will start the season with the weakest team in League Two and a budget one-third as high as Gillingham, MK Dons, Carlisle United, and Bradford City, now owned by the Star family. 
+
+Max has stated his intention to win the FA Youth Cup, he must develop the Bumpers Bank training ground, and he must reinforce his squad after several departures. 
+
+The good news? He has a million pounds to spend. The bad news? A million ain't what it used to be.
 
 ## Real-Time Reactions
 
