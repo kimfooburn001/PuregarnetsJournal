@@ -3,7 +3,10 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ReviewsExplorer from '../../components/islands/ReviewsExplorer.svelte';
 import { resolveReviewCover } from '../../lib/covers';
-import { resolveSeriesReviewData } from '../../lib/review-series';
+import {
+  extractReviewBlurb,
+  resolveSeriesReviewData,
+} from '../../lib/review-series';
 import type { Post, ReviewTier } from '../../lib/types';
 import { SITE_BASE, withBase } from '../../config';
 
@@ -15,6 +18,10 @@ const sorted = entries.sort((a, b) => a.data.weight - b.data.weight);
 const posts: Post[] = await Promise.all(
   sorted.map(async (entry) => {
     const data = resolveSeriesReviewData(entry, entries);
+    const description =
+      entry.data.series_name && !entry.data.tags.includes('series')
+        ? extractReviewBlurb(entry.body) ?? data.description
+        : data.description;
     const cover = await resolveReviewCover(entry);
     const sortedTags = [...data.tags].sort().map((t) => t.toLowerCase());
     const reviewPath = withBase(`/reviews/${entry.id}/`);
@@ -30,8 +37,8 @@ const posts: Post[] = await Promise.all(
       tags: sortedTags,
       serieswordcount: data.serieswordcount,
       links: Object.entries(data.links).map(([name, link]) => ({ name, link })),
-      sentence: data.description,
-      description: data.description,
+      sentence: description,
+      description,
       search_term: `${data.auth} ${data.name} ${data.search_terms}`.toLowerCase(),
       img: cover.src,
       cover: { srcset: cover.srcset },
