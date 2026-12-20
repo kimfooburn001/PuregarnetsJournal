@@ -11,7 +11,7 @@ categories: [book-reviews]
 review: A
 weight: 100030
 serieswordcount: 2600000
-name: "Player Manager"
+name: "Player Manager Series"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
