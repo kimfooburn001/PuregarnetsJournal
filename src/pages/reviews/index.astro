@@ -13,7 +13,10 @@ import { SITE_BASE, withBase } from '../../config';
 const BASE = SITE_BASE.replace(/\/$/, '');
 
 const entries = await getCollection('reviews');
-const sorted = entries.sort((a, b) => a.data.weight - b.data.weight);
+const sorted = entries.sort((a, b) => {
+  const weightDifference = a.data.weight - b.data.weight;
+  return weightDifference || +b.data.date - +a.data.date;
+});
 
 const posts: Post[] = await Promise.all(
   sorted.map(async (entry) => {
