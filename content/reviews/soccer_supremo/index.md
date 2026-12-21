@@ -45,18 +45,61 @@ As if.
 
 ## Thoughts
 
+We have reached the soft restart of the series. 6 free and available books to go 🥲
 
+Ok, so the recappy parts for the first 4 chapters were painfully draggy because it pretty obvious it was recaping the important bits of the previous 14 books by reintroducing some of the characters and formative Max experiences to potential new readers.
 
-## Pros
+The author also introduced a new character in what feels almost to be a placeholder to explain rudimentary football concepts to. All these were done in these long paragraphs of Max explaining to the readers/the new character, ugh.
 
+But unlike previous books, where it was done to an interestingly novel effect (like interviews/podcasts/chat groups) in other POVs, this time, it was done by Max. And it was so painfully long 😩 I wish the author utilised the other POV to explain some of the stuff-at least to give the old readers something new and fun to read.
 
+Ok, complaint done; now the best parts of the book 😆
 
-## Cons
+I reeeally like the Bayern Munich section! Max handled it so much better than Grimsby! I love seeing how he dealt with things this time and how he brings over the players! It’s always the best feeling when we see the neglected and the younger players get drawn in by Max. Also, when Max shows his chops to a bunch of strangers! And the international setting! It’s a lot more fun to read when you and Max know they’re there for a short while and don’t have to stress about the club’s 10 years in the future.
 
-
+Then, we got the last bit, the thing that Max agreed to do the job for. And while I like the epicness of what Max wanted to do and what he required of his players to achieve it, everything else surrounding it didn’t really land for me 🤷‍♀️
 
 ## Real-Time Reactions
 
+*Book 1 and Player Manager spoilers ahead! I like to note down any memorable story highlights that happen and any thoughts I had at that point with chapter stamps.
+
+### C2
+
+Darren 'Dazza' Smith, a hulking Australian striker trundled forward like a good-natured battering ram,…
+
+Some lovely prose is back, “good natured battering ram" 😆
+
+———
+
+Ok, I know it’s a new series that’s meant to stand alone for new readers but it has been two chapters and we are still recapping football basics and past book events. Normally, the author is pretty good in using novel ways to recap, but this time, he used a very thin pretence to cover the recapping.
+
+It was a drag to read through all the reintroductions of all the people Max mentions, some painfully basic football fundamentals, the curse and its effects, etc. I wish we had another outside POV to do all this.
+
+### C6
+
+I would absolutely love to get an outsider's POV of Chester’s people/fan watching everything that is happening with Max over at Bayern.
+
+Like watching Max’s behaviour on TV and then pinpointing what he is feeling, wondering how the Bayern people are feeling over his actions and all that. I really, really want that because it’s all different from how Chester is run and they should be wondering how Max is dealing with it. And also how everyone else is dealing with Max 😂
+
+### C10
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Paul: <br />
+"Max," he said, adjusting his cuffs. "Where did you get the idea I was scared of a little drama, of a little conflict? FC Hollywood," he said, pausing for effect, his timing impeccable, "was my invention."</button>
+
+Wait, the combative Paul Braun? Dang, that’s some hidden depths 😂
+
+### C11
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…when my players arrive, call the newspapers. I learned that my star midfielder hated the national team's star striker, so I bought the striker.</button>
+
+Wow, that sounds anathema to Max and Chester. But it’s somehow wilder that it came from Paul.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">The triumvirate had given me a dream job, had put an enormous amount of trust in me, even if Paul was partially doing it, surprisingly, for the lolz.</button>
+
+What this sentence says about Paul is just wild 😂
+
+### C13
 
 
-### Book 1 Chapter 26 
+
+
