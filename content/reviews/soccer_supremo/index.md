@@ -4,7 +4,7 @@ series_order: 1
 title: "A Review of Ted Steel's 'Soccer Supremo'"
 short_title: "SS 1"
 description: "A grounded sports progression fantasy about a smart-ass guy that gains a football-based system. Best part, the relationship building."
-date: 2026-10-22
+date: 2026-12-22
 read_on: 2026-10-12
 auth: Ted Steel
 categories: [book-reviews]
