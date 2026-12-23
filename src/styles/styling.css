@@ -248,6 +248,10 @@
     @apply text-[1.5rem] sm:text-[2rem] leading-snug sm:leading-normal text-green-300;
   }
 
+  .about-page .about h1.name {
+    text-align: center !important;
+  }
+
   a:not(.no-under) {
     @apply under text-main-200;
     box-shadow: 0 10px 0 0 #ffa93800, inset 0 -0.125em #115e59;
