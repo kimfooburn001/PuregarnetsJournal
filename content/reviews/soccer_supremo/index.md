@@ -102,9 +102,11 @@ What this sentence says about Paul is just wild 😂
 
 Hmmm, I loved the good parts, the buildup, and the amazing and cool football. But everything else felt a bit headscratchingly. Probably because I have zero knowledge of the context, I suppose.
 
-   1. I didn’t feel that what Max was doing was infuriating enough to cause such violence in reaction? I can understand when people want to hit him because I felt he was super dumb at times but this wasn’t really one of them. Maybe I need an outsider's POV of those Hungarian fans to feel the anger. Now it feels disjointed.
-   2. I have no context or knowledge about all the human rights issues or about Hungary and their place in all that. So I couldn’t ride off the righteous indignation of Max that had drove him to do all this. The emotions of that nature in the scene were a bit too distant for me.
-   3. After all that suspense and teasing about what Max was planning, I kind of feel underwhelmed about what he did? 😅 Was wondering what shocking/combative thing he was going to do and what I got was him wearing pride colours under his hoodie, dancing around and taking the piss in front of the cameras.
+   1.  I didn’t feel that what Max was doing was infuriating enough to cause such violence in reaction? I can understand when people want to hit him because I felt he was super dumb at times but this wasn’t really one of them. Maybe I need an outsider's POV of those Hungarian fans to feel the anger. Now it feels disjointed.
+   
+   2.  I have no context or knowledge about all the human rights issues or about Hungary and their place in all that. So I couldn’t ride off the righteous indignation of Max that had drove him to do all this. The emotions of that nature in the scene were a bit too distant for me.
+   
+   3.  After all that suspense and teasing about what Max was planning, I kind of feel underwhelmed about what he did? 😅 Was wondering what shocking/combative thing he was going to do and what I got was him wearing pride colours under his hoodie, dancing around and taking the piss in front of the cameras.
 
 
 
