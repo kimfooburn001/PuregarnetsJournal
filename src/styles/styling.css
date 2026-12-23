@@ -244,16 +244,8 @@
     padding-top: 1.5rem;   /* keep similar spacing to existing heading rules */
   }
 
-  .blog-post.about-page .about > h1.name {
-    text-align: center !important;
-  }
-
   .about-page .about .subtitle {
     @apply text-[1.5rem] sm:text-[2rem] leading-snug sm:leading-normal text-green-300;
-  }
-
-  .about-page .about h1.name {
-    text-align: center !important;
   }
 
   a:not(.no-under) {
