@@ -124,6 +124,10 @@ body {
   }
   .name {
     @apply text-7xl;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    text-align: center;
   }
   .subtitle {
     @apply text-2xl font-thin max-w-2xl mx-auto px-4 sm:px-6 md:px-8 leading-relaxed text-green-100;
