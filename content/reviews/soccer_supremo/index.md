@@ -109,6 +109,24 @@ Hmmm, I loved the good parts, the buildup, and the amazing and cool football. Bu
    
    3.  After all that suspense and teasing about what Max was planning, I kind of feel underwhelmed about what he did? 😅 Was wondering what shocking/combative thing he was going to do and what I got was him wearing pride colours under his hoodie, dancing around and taking the piss in front of the cameras.
 
+The plan to get Hungary kicked out was suitably grand and full of awe, but the execution didn’t quite land for me. I’m wondering if I am missing a bunch of world- and Hungary-related football context or something.
 
+I also don’t quite get why all this would affect the prime minister guy personally. If he’s such a bad guy/big shot, won’t he just command everyone to not mention the thing and make an example out of them if they do? Maybe it’s a death by a thousand cuts sort of plan.
 
+So I think it would have landed far better if the author used the start of the book to introduce/foreshadow all these concepts and why it affects Max instead of recapping super basic things from Player Manager and the basics of football that longtime readers have definitely memorised 14 books later.
 
+Because I’m not sure if those 3-4 chapters of recaps were all that helpful for new readers anyway 😅 Hopefully, the next chapters would elaborate on some of my misalignments of the scene. (Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">It didn't; no extra info 🙃</button>)
+
+### C14
+
+In other news, I feel really sorry for the Bayern players for not being able to go out on a high note. I can bet that they were having the best experience of their lives, especially in that last game where they ventured into addicting Relationism in a real match. Too bad they couldn’t relish in it.
+
+It also seemed bad because what if the bad press takes it out on them because they were present while Max was not. I’m also wondering if the negativity will affect Chester’s transfers. Maybe high-profile managers would not want to take his players in the near future (aka Pascal) because they don’t want to touch any of that until things cool off. Like, what if those players get ideas from this lunatic lol. (Edit: <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Lol, nope. What the heck, it was all unexpected good consequences instead?? 🙃</button>)
+
+———
+
+Uhh, hmm. Idk. All these newspaper articles, tweets and such of everyone being all proud around Max, constantly showing him the news about him, it feels cringy somehwhat. Not quite realistic? “England’s Pride”, famous people dropping one-liners about pride and Max, everyone being all “so proud of you, Max!" – it all feels forced by the author to show wish fulfilment 😅
+
+Because I highly, highly doubt that people in England, Chester, are legit all gungho/rawrrrh raaarhh, gay rights, hur hurrr!! Because I don’t think it affects them personally, and most people are naturally selfish and typically have the attitude of close one eye, right.
+
+I feel like, to land the landing, this issue must be a big thing that has personal stakes for someone near Max (or for Max to encounter some rando and learn his sad life story in one meeting lol) for it to make the people praising Max feel authentic. But you know, there wasn’t even lip service to give some reason for Max to choose this specific issue to go to battle with.
