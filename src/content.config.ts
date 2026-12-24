@@ -51,6 +51,8 @@ const reviews = defineCollection({
     }, z.object({
       series_name: z.string().trim().min(1).optional(),
       series_order: z.number().int().positive().optional(),
+      paginator_previous: z.string().trim().min(1).optional(),
+      paginator_next: z.string().trim().min(1).optional(),
       title: z.string(),
       name: z.string(),
       description: z.string().default(''),
