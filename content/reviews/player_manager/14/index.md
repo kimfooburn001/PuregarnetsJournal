@@ -1,6 +1,7 @@
 ---
 series_name: "Player Manager"
 series_order: 14
+paginator_next: "soccer_supremo"
 title: "A Review of Ted Steel's 'Player Manager 14'"
 short_title: "PM 14"
 description: 
