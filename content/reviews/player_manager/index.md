@@ -6,6 +6,7 @@ short_title: "PM 1"
 description: "A grounded sports progression fantasy about a smart-ass guy that gains a football-based system. Best part, the relationship building."
 date: 2026-10-13
 read_on: 2026-11-12
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1w2jho2/in_the_middle_of_reading_player_manager_and_i/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
