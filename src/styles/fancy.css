@@ -127,6 +127,14 @@ svg.ico {
       -webkit-line-clamp: 2;
       overflow: hidden;
     }
+
+    span.tier-title--small {
+      font-size: 0.6875rem;
+    }
+
+    span.tier-title--smaller {
+      font-size: 0.625rem;
+    }
   }
 }
 
