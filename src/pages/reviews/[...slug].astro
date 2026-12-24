@@ -49,11 +49,13 @@ const seriesReviews = entry.data.series_name
       )
   : [];
 const seriesIndex = seriesReviews.findIndex((review) => review.id === entry.id);
-const previousReview = seriesIndex > 0 ? seriesReviews[seriesIndex - 1] : undefined;
+const previousReview =
+  (seriesIndex > 0 ? seriesReviews[seriesIndex - 1] : undefined) ??
+  allEntries.find((review) => review.id === entry.data.paginator_previous);
 const nextReview =
   seriesIndex >= 0 && seriesIndex < seriesReviews.length - 1
     ? seriesReviews[seriesIndex + 1]
-    : undefined;
+    : allEntries.find((review) => review.id === entry.data.paginator_next);
 const readOnDate = entry.data.read_on ?? entry.data.date;
 const postedDate = entry.data.date;
 function formatReviewDate(date: Date) {
