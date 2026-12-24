@@ -21,9 +21,13 @@ const {
   wrapperClass = 'mx-auto mt-4 w-full max-w-[42rem]',
   ariaLabel = `${entry.data.series_name} book reviews`,
 } = Astro.props;
+const showPaginator =
+  seriesReviews.length > 1 ||
+  (previousReview && previousReview.data.series_name !== entry.data.series_name) ||
+  (nextReview && nextReview.data.series_name !== entry.data.series_name);
 ---
 
-{seriesReviews.length > 1 && (
+{showPaginator && (
   <div class={`${wrapperClass} pb-16 sm:pb-0`}>
     <nav
       aria-label={ariaLabel}
