@@ -331,6 +331,34 @@
   // caption keeps uniform brightness. Empty string = neutral CSS fallback
   // (videos, all-bright/grayscale bottoms, tainted canvas).
   let captionColor = $state('');
+  let tierTitleEl: HTMLSpanElement | undefined = $state();
+  let tierTitleSize = $state(0);
+
+  $effect(() => {
+    if (layout !== 'tier' || !tierTitleEl) return;
+    void post.name;
+
+    const title = tierTitleEl;
+    const measure = () => {
+      title.classList.remove('tier-title--small', 'tier-title--smaller');
+      tierTitleSize = 0;
+
+      if (title.scrollHeight > title.clientHeight) {
+        title.classList.add('tier-title--small');
+        tierTitleSize = 1;
+      }
+      if (title.scrollHeight > title.clientHeight) {
+        title.classList.remove('tier-title--small');
+        title.classList.add('tier-title--smaller');
+        tierTitleSize = 2;
+      }
+    };
+
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(title);
+    return () => observer.disconnect();
+  });
 
   function captionColorFor(img: HTMLImageElement): string {
     try {
@@ -534,7 +562,11 @@
                      fancy.css). Inner span carries the 2-line clamp so the
                      outer flex box can vertically center 1-line titles. -->
                 <p class="tier-title" style:background-color={captionColor}>
-                  <span>{post.name}</span>
+                  <span
+                    bind:this={tierTitleEl}
+                    class:tier-title--small={tierTitleSize === 1}
+                    class:tier-title--smaller={tierTitleSize === 2}
+                  >{post.name}</span>
                 </p>
               {/if}
               <!-- Only the wide layout shows the text panel; cover/tier
