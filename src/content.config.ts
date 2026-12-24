@@ -80,6 +80,7 @@ const reviews = defineCollection({
         z.number().int().positive()
       ).optional(),
       read_through: z.string().optional(),
+      reddit_post: z.string().url().optional(),
       search_terms: z.string().default(''),
       aliases: z.array(z.string()).default([]),
       // Link values may be null or blank in frontmatter to inherit from the
