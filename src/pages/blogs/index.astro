@@ -61,7 +61,7 @@ const reviewPosts: TaggedEntry[] = await Promise.all(
       entry.data.series_name && !entry.data.tags.includes('series')
         ? extractReviewBlurb(entry.body) ?? data.description
         : data.description;
-    const cover = await resolveReviewCover(entry);
+    const cover = await resolveReviewCover(entry, reviewEntries);
     const reviewPath = withBase(`/reviews/${entry.id}/`);
     const tags = new Set([...data.tags].map((tag) => tag.toLowerCase()));
 
