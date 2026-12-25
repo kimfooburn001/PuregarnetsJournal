@@ -6,6 +6,7 @@ short_title: "PM 7"
 description: 
 read_on: 2026-09-16
 date: 2026-12-18
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1whuaso/player_manager_book_7_highlights/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
