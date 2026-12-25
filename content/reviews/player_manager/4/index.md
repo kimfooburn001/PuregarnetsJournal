@@ -6,6 +6,7 @@ short_title: "PM 4"
 description: 
 read_on: 2026-09-09
 date: 2026-12-18
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1waepox/book_4_player_manager_i_have_started_it_and_wow/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
