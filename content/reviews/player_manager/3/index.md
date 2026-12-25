@@ -6,6 +6,7 @@ short_title: "PM 3"
 description: 
 date: 2026-12-16
 read_on: 2026-09-07
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1w9husu/player_manager_book_3_first/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
