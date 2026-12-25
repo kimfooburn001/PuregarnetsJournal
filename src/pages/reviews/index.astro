@@ -25,7 +25,7 @@ const posts: Post[] = await Promise.all(
       entry.data.series_name && !entry.data.tags.includes('series')
         ? extractReviewBlurb(entry.body) ?? data.description
         : data.description;
-    const cover = await resolveReviewCover(entry);
+    const cover = await resolveReviewCover(entry, entries);
     const sortedTags = [...data.tags].sort().map((t) => t.toLowerCase());
     const reviewPath = withBase(`/reviews/${entry.id}/`);
     return {
