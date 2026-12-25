@@ -6,6 +6,7 @@ short_title: "PM 12"
 description: 
 date: 2026-12-20
 read_on: 2026-09-30
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1wu9nzy/player_manager_book_12_highlightsreactionsthoughts/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
