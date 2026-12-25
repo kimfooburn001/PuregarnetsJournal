@@ -80,6 +80,20 @@ function findColocated(entry: Resolvable): ImageMetadata | undefined {
   return undefined;
 }
 
+function findSeriesBookOneCover(
+  seriesName: string | undefined,
+  allReviews: CollectionEntry<'reviews'>[],
+): ImageMetadata | undefined {
+  if (!seriesName) return undefined;
+
+  const bookOne = allReviews.find(
+    (review) =>
+      review.data.series_name === seriesName &&
+      review.data.series_order === 1
+  );
+  return bookOne ? findColocatedExplicit(bookOne, 'cover.jpg') : undefined;
+}
+
 function findThemeCover(entry: Resolvable): ImageMetadata | undefined {
   for (const [path, mod] of Object.entries(THEME_COVERS)) {
     const stem = path.split('/').pop()!.split('.')[0];
@@ -97,11 +111,21 @@ function pickPlaceholder(entry: Resolvable): ImageMetadata {
   return PLACEHOLDER_LIST[(day - 1) % PLACEHOLDER_LIST.length];
 }
 
-function resolveSource(entry: Resolvable): ImageMetadata {
+function resolveSource(
+  entry: Resolvable,
+  allReviews: CollectionEntry<'reviews'>[] = [],
+): ImageMetadata {
   const explicit = (entry.data as { images?: string[] }).images?.[0];
   if (explicit) {
     const m = findColocatedExplicit(entry, explicit);
     if (m) return m;
+  }
+  if (entry.collection === 'reviews') {
+    const bookOneCover = findSeriesBookOneCover(
+      entry.data.series_name,
+      allReviews,
+    );
+    if (bookOneCover) return bookOneCover;
   }
   return findColocated(entry) ?? findThemeCover(entry) ?? pickPlaceholder(entry);
 }
@@ -123,9 +147,12 @@ export async function resolveCover(
 }
 
 /** Review cards display a fixed 5:8 frame, including non-5:8 originals. */
-export async function resolveReviewCover(entry: CollectionEntry<'reviews'>) {
+export async function resolveReviewCover(
+  entry: CollectionEntry<'reviews'>,
+  allReviews: CollectionEntry<'reviews'>[],
+) {
   const smallest = await getImage({
-    src: resolveSource(entry), width: 150, height: 240, fit: 'fill',
+    src: resolveSource(entry, allReviews), width: 150, height: 240, fit: 'fill',
     quality: 85, format: 'webp',
   });
   // Read normalized metadata: accessing the imported proxy's dimensions also
