@@ -6,6 +6,7 @@ short_title: "PM 2"
 description: 
 date: 2026-12-09
 read_on: 2026-09-04
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1w4hnod/book_2_player_manager_reactionsquestionscomments/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
