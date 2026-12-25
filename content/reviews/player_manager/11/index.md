@@ -6,6 +6,7 @@ short_title: "PM 11"
 description: 
 date: 2026-12-19
 read_on: 2026-09-25
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1wpzlwq/book_11_player_manager_thoughts_reactions_review/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
