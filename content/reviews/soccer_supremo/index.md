@@ -7,6 +7,7 @@ short_title: "SS 1"
 description: "A grounded sports progression fantasy about a smart-ass guy that gains a football-based system. Best part, the relationship building."
 date: 2026-12-22
 read_on: 2026-10-12
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1x44h5h/soccer_supremo_book_1_highlightsreactionsthoughts/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
