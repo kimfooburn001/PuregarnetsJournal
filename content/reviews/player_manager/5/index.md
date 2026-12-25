@@ -6,6 +6,7 @@ short_title: "PM 5"
 description: 
 read_on: 2026-09-12
 date: 2026-12-18
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1wdnzoq/book_5_player_manager_commentsimppressions_from/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
