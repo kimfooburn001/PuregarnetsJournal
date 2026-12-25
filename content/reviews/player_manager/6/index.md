@@ -6,6 +6,7 @@ short_title: "PM 6"
 description: 
 date: 2026-12-18
 read_on: 2026-09-18
+reddit_post: https://www.reddit.com/r/ProgressionFantasy/comments/1wf8kgv/player_manager_book_6_first_impressionsknee_jerk/
 auth: Ted Steel
 categories: [book-reviews]
 review: A
